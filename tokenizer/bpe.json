@@ -1,0 +1,9421 @@
+{
+  "version": "1.0",
+  "truncation": null,
+  "padding": null,
+  "added_tokens": [
+    {
+      "id": 0,
+      "content": "<PAD>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 1,
+      "content": "<UNK>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    }
+  ],
+  "normalizer": null,
+  "pre_tokenizer": {
+    "type": "Whitespace"
+  },
+  "post_processor": null,
+  "decoder": null,
+  "model": {
+    "type": "BPE",
+    "dropout": null,
+    "unk_token": "<UNK>",
+    "continuing_subword_prefix": null,
+    "end_of_word_suffix": null,
+    "fuse_unk": false,
+    "byte_fallback": false,
+    "ignore_merges": false,
+    "vocab": {
+      "<PAD>": 0,
+      "<UNK>": 1,
+      "!": 2,
+      "\"": 3,
+      "#": 4,
+      "$": 5,
+      "%": 6,
+      "&": 7,
+      "'": 8,
+      "(": 9,
+      ")": 10,
+      "*": 11,
+      "+": 12,
+      ",": 13,
+      "-": 14,
+      ".": 15,
+      "/": 16,
+      "0": 17,
+      "1": 18,
+      "2": 19,
+      "3": 20,
+      "4": 21,
+      "5": 22,
+      "6": 23,
+      "7": 24,
+      "8": 25,
+      "9": 26,
+      ":": 27,
+      ";": 28,
+      "<": 29,
+      "=": 30,
+      ">": 31,
+      "?": 32,
+      "@": 33,
+      "D": 34,
+      "E": 35,
+      "N": 36,
+      "[": 37,
+      "\\": 38,
+      "]": 39,
+      "^": 40,
+      "_": 41,
+      "`": 42,
+      "a": 43,
+      "b": 44,
+      "c": 45,
+      "d": 46,
+      "e": 47,
+      "f": 48,
+      "g": 49,
+      "h": 50,
+      "i": 51,
+      "j": 52,
+      "k": 53,
+      "l": 54,
+      "m": 55,
+      "n": 56,
+      "o": 57,
+      "p": 58,
+      "q": 59,
+      "r": 60,
+      "s": 61,
+      "t": 62,
+      "u": 63,
+      "v": 64,
+      "w": 65,
+      "x": 66,
+      "y": 67,
+      "z": 68,
+      "{": 69,
+      "|": 70,
+      "}": 71,
+      "~": 72,
+      "£": 73,
+      "¥": 74,
+      "§": 75,
+      "©": 76,
+      "«": 77,
+      "°": 78,
+      "±": 79,
+      "²": 80,
+      "³": 81,
+      "»": 82,
+      "×": 83,
+      "à": 84,
+      "á": 85,
+      "é": 86,
+      "î": 87,
+      "ó": 88,
+      "÷": 89,
+      "ā": 90,
+      "ε": 91,
+      "θ": 92,
+      "π": 93,
+      "؃": 94,
+      "؈": 95,
+      "ؐ": 96,
+      "ؓ": 97,
+      "ؔ": 98,
+      "ؗ": 99,
+      "ء": 100,
+      "​": 101,
+      "–": 102,
+      "—": 103,
+      "―": 104,
+      "‘": 105,
+      "’": 106,
+      "“": 107,
+      "”": 108,
+      "…": 109,
+      "←": 110,
+      "→": 111,
+      "∀": 112,
+      "∑": 113,
+      "√": 114,
+      "∞": 115,
+      "∧": 116,
+      "∫": 117,
+      "≤": 118,
+      "≥": 119,
+      "⊕": 120,
+      "⋅": 121,
+      "⌊": 122,
+      "⌋": 123,
+      "─": 124,
+      "│": 125,
+      "┌": 126,
+      "┐": 127,
+      "└": 128,
+      "┘": 129,
+      "├": 130,
+      "┤": 131,
+      "┬": 132,
+      "┴": 133,
+      "┼": 134,
+      "═": 135,
+      "║": 136,
+      "╔": 137,
+      "╗": 138,
+      "╚": 139,
+      "╝": 140,
+      "╠": 141,
+      "╣": 142,
+      "╦": 143,
+      "╩": 144,
+      "╬": 145,
+      "。": 146,
+      "あ": 147,
+      "い": 148,
+      "う": 149,
+      "が": 150,
+      "つ": 151,
+      "と": 152,
+      "も": 153,
+      "り": 154,
+      "𝜎": 155,
+      "in": 156,
+      "th": 157,
+      "st": 158,
+      "re": 159,
+      "er": 160,
+      "en": 161,
+      "or": 162,
+      "at": 163,
+      "EN": 164,
+      "END": 165,
+      "on": 166,
+      "ar": 167,
+      "the": 168,
+      "an": 169,
+      "le": 170,
+      "ing": 171,
+      "de": 172,
+      "um": 173,
+      "se": 174,
+      "al": 175,
+      "it": 176,
+      "ct": 177,
+      "to": 178,
+      "str": 179,
+      "int": 180,
+      "co": 181,
+      "me": 182,
+      "li": 183,
+      "pr": 184,
+      "ur": 185,
+      "num": 186,
+      "ge": 187,
+      "ate": 188,
+      "arr": 189,
+      "of": 190,
+      "ion": 191,
+      "ent": 192,
+      "ut": 193,
+      "is": 194,
+      "string": 195,
+      "for": 196,
+      "lo": 197,
+      "ch": 198,
+      "and": 199,
+      "un": 200,
+      "as": 201,
+      "ret": 202,
+      "urn": 203,
+      "return": 204,
+      "if": 205,
+      "list": 206,
+      "ame": 207,
+      "ro": 208,
+      "ay": 209,
+      "iv": 210,
+      "):": 211,
+      "ers": 212,
+      "mp": 213,
+      "name": 214,
+      "numb": 215,
+      "ma": 216,
+      "ce": 217,
+      "print": 218,
+      "ite": 219,
+      "</": 220,
+      "ul": 221,
+      "con": 222,
+      "ex": 223,
+      "he": 224,
+      "ction": 225,
+      "ab": 226,
+      "ue": 227,
+      "array": 228,
+      "ord": 229,
+      "ad": 230,
+      "def": 231,
+      ");": 232,
+      "ment": 233,
+      "res": 234,
+      "cre": 235,
+      "id": 236,
+      "create": 237,
+      "age": 238,
+      "us": 239,
+      "pro": 240,
+      "ra": 241,
+      "ri": 242,
+      "fun": 243,
+      "put": 244,
+      "len": 245,
+      "ub": 246,
+      "function": 247,
+      "val": 248,
+      "ke": 249,
+      "ort": 250,
+      "giv": 251,
+      "wr": 252,
+      "given": 253,
+      "ith": 254,
+      "write": 255,
+      "rom": 256,
+      "qu": 257,
+      "ht": 258,
+      "from": 259,
+      "lement": 260,
+      "av": 261,
+      "fi": 262,
+      "number": 263,
+      "cl": 264,
+      "dat": 265,
+      "10": 266,
+      "\",": 267,
+      "ass": 268,
+      "llo": 269,
+      "mo": 270,
+      "that": 271,
+      "word": 272,
+      "code": 273,
+      "out": 274,
+      "el": 275,
+      "ed": 276,
+      "ap": 277,
+      "element": 278,
+      "able": 279,
+      "di": 280,
+      "no": 281,
+      "data": 282,
+      "numbers": 283,
+      "char": 284,
+      "()": 285,
+      "tw": 286,
+      "',": 287,
+      "ext": 288,
+      "pt": 289,
+      "ne": 290,
+      "ta": 291,
+      "sum": 292,
+      "pe": 293,
+      "all": 294,
+      "wh": 295,
+      "value": 296,
+      "let": 297,
+      "==": 298,
+      "unt": 299,
+      "end": 300,
+      "il": 301,
+      "=\"": 302,
+      "ange": 303,
+      "ck": 304,
+      "gra": 305,
+      "ver": 306,
+      "ult": 307,
+      "be": 308,
+      "with": 309,
+      "es": 310,
+      "fo": 311,
+      "//": 312,
+      "py": 313,
+      "ind": 314,
+      "class": 315,
+      "pl": 316,
+      "om": 317,
+      "(\"": 318,
+      "tr": 319,
+      "are": 320,
+      "si": 321,
+      "count": 322,
+      "ation": 323,
+      "max": 324,
+      "input": 325,
+      "bo": 326,
+      "\"\"": 327,
+      "lic": 328,
+      "do": 329,
+      "sort": 330,
+      "sel": 331,
+      "jav": 332,
+      "self": 333,
+      "table": 334,
+      "ml": 335,
+      "po": 336,
+      "act": 337,
+      "__": 338,
+      "range": 339,
+      "pyth": 340,
+      "td": 341,
+      "python": 342,
+      "this": 343,
+      "my": 344,
+      "ic": 345,
+      "te": 346,
+      "gram": 347,
+      "up": 348,
+      "cri": 349,
+      "get": 350,
+      "find": 351,
+      "html": 352,
+      "))": 353,
+      "add": 354,
+      "ary": 355,
+      "leng": 356,
+      "length": 357,
+      "so": 358,
+      "col": 359,
+      "result": 360,
+      "two": 361,
+      "cript": 362,
+      "ime": 363,
+      "program": 364,
+      "ter": 365,
+      "ren": 366,
+      "++": 367,
+      "uct": 368,
+      "app": 369,
+      "cur": 370,
+      "imp": 371,
+      "ve": 372,
+      "llow": 373,
+      "sele": 374,
+      "_list": 375,
+      "ase": 376,
+      "new": 377,
+      "--": 378,
+      "[]": 379,
+      "ci": 380,
+      "\":": 381,
+      "item": 382,
+      "comp": 383,
+      "select": 384,
+      "follow": 385,
+      "text": 386,
+      "form": 387,
+      "ty": 388,
+      "whi": 389,
+      "per": 390,
+      "ld": 391,
+      "output": 392,
+      "set": 393,
+      "pub": 394,
+      "following": 395,
+      "by": 396,
+      "ss": 397,
+      "key": 398,
+      "public": 399,
+      "cal": 400,
+      "hello": 401,
+      "using": 402,
+      "rand": 403,
+      "ho": 404,
+      "ac": 405,
+      "jo": 406,
+      "erate": 407,
+      "sub": 408,
+      "ye": 409,
+      "':": 410,
+      "use": 411,
+      "par": 412,
+      "com": 413,
+      "wor": 414,
+      "head": 415,
+      "else": 416,
+      "00": 417,
+      "ig": 418,
+      "sq": 419,
+      "div": 420,
+      "one": 421,
+      "date": 422,
+      "elements": 423,
+      "ph": 424,
+      "gen": 425,
+      "quer": 426,
+      "import": 427,
+      "+=": 428,
+      "query": 429,
+      "random": 430,
+      "ence": 431,
+      "ob": 432,
+      "not": 433,
+      "sql": 434,
+      "ine": 435,
+      "node": 436,
+      "words": 437,
+      "can": 438,
+      "var": 439,
+      "od": 440,
+      "tit": 441,
+      "gest": 442,
+      "ze": 443,
+      "inte": 444,
+      "],": 445,
+      "world": 446,
+      "('": 447,
+      "inde": 448,
+      "rst": 449,
+      "op": 450,
+      "main": 451,
+      "ascript": 452,
+      "javascript": 453,
+      "im": 454,
+      "\">": 455,
+      "index": 456,
+      "row": 457,
+      "charact": 458,
+      "type": 459,
+      "ress": 460,
+      "obj": 461,
+      "generate": 462,
+      "integ": 463,
+      "emp": 464,
+      "ect": 465,
+      "first": 466,
+      "ust": 467,
+      "struct": 468,
+      "\")": 469,
+      "here": 470,
+      "we": 471,
+      "title": 472,
+      "min": 473,
+      "++)": 474,
+      "calc": 475,
+      "la": 476,
+      "dy": 477,
+      "mat": 478,
+      "ach": 479,
+      "ip": 480,
+      "order": 481,
+      "strings": 482,
+      "verse": 483,
+      "del": 484,
+      "gor": 485,
+      "vo": 486,
+      "user": 487,
+      "calcul": 488,
+      "mple": 489,
+      "20": 490,
+      "ree": 491,
+      "];": 492,
+      "log": 493,
+      "sy": 494,
+      "tain": 495,
+      "ace": 496,
+      "low": 497,
+      "che": 498,
+      "\"\"\"": 499,
+      "java": 500,
+      "que": 501,
+      "])": 502,
+      "body": 503,
+      "object": 504,
+      "time": 505,
+      "model": 506,
+      "hn": 507,
+      "yo": 508,
+      "cust": 509,
+      "ser": 510,
+      "john": 511,
+      "ste": 512,
+      "fe": 513,
+      "custom": 514,
+      "ice": 515,
+      "curren": 516,
+      "take": 517,
+      "emplo": 518,
+      "true": 519,
+      "where": 520,
+      "employe": 521,
+      "mon": 522,
+      "ithm": 523,
+      "sent": 524,
+      "gorithm": 525,
+      "reverse": 526,
+      "algorithm": 527,
+      "check": 528,
+      "ample": 529,
+      "ity": 530,
+      "append": 531,
+      "calculate": 532,
+      "loop": 533,
+      "ir": 534,
+      "contain": 535,
+      "mail": 536,
+      "')": 537,
+      "nums": 538,
+      "ive": 539,
+      "while": 540,
+      "dif": 541,
+      "ot": 542,
+      "ud": 543,
+      "temp": 544,
+      "ack": 545,
+      "12": 546,
+      "_string": 547,
+      "colum": 548,
+      "its": 549,
+      "column": 550,
+      "ure": 551,
+      "fib": 552,
+      "email": 553,
+      "ly": 554,
+      "art": 555,
+      "js": 556,
+      "state": 557,
+      "fal": 558,
+      "takes": 559,
+      "stat": 560,
+      "conso": 561,
+      "false": 562,
+      "console": 563,
+      "tal": 564,
+      "returns": 565,
+      "meth": 566,
+      "sentence": 567,
+      "tra": 568,
+      "prime": 569,
+      "dict": 570,
+      "red": 571,
+      "page": 572,
+      "ang": 573,
+      "ug": 574,
+      "arg": 575,
+      "total": 576,
+      "prod": 577,
+      "which": 578,
+      "stud": 579,
+      "max_": 580,
+      "student": 581,
+      "stem": 582,
+      "each": 583,
+      "arch": 584,
+      "system": 585,
+      "lon": 586,
+      "vi": 587,
+      "size": 588,
+      "next": 589,
+      "am": 590,
+      "bin": 591,
+      "diction": 592,
+      "ther": 593,
+      "example": 594,
+      "method": 595,
+      "des": 596,
+      "search": 597,
+      "case": 598,
+      "sto": 599,
+      "ft": 600,
+      "you": 601,
+      "but": 602,
+      "vert": 603,
+      "start": 604,
+      "fre": 605,
+      "exp": 606,
+      "ght": 607,
+      "last": 608,
+      "json": 609,
+      "void": 610,
+      "ial": 611,
+      "und": 612,
+      "pre": 613,
+      "left": 614,
+      "current": 615,
+      "ev": 616,
+      "twe": 617,
+      "product": 618,
+      "ument": 619,
+      "();": 620,
+      "25": 621,
+      "ble": 622,
+      "sorted": 623,
+      "pass": 624,
+      "][": 625,
+      "init": 626,
+      "remo": 627,
+      "cond": 628,
+      "test": 629,
+      "convert": 630,
+      "\");": 631,
+      "lin": 632,
+      "values": 633,
+      "static": 634,
+      "how": 635,
+      "root": 636,
+      "construct": 637,
+      "play": 638,
+      "fibon": 639,
+      "fibonac": 640,
+      "betwe": 641,
+      "between": 642,
+      "incl": 643,
+      "['": 644,
+      "used": 645,
+      "dis": 646,
+      "right": 647,
+      "const": 648,
+      "matri": 649,
+      "color": 650,
+      "characters": 651,
+      "[\"": 652,
+      "fibonacci": 653,
+      "_name": 654,
+      "\";": 655,
+      "web": 656,
+      "----": 657,
+      "ance": 658,
+      "vari": 659,
+      "than": 660,
+      "pos": 661,
+      "lab": 662,
+      "place": 663,
+      "ition": 664,
+      "gn": 665,
+      "longest": 666,
+      "mit": 667,
+      "<<": 668,
+      "dictionary": 669,
+      "_id": 670,
+      "line": 671,
+      "h1": 672,
+      "items": 673,
+      "\".": 674,
+      "gre": 675,
+      "matrix": 676,
+      "into": 677,
+      "imum": 678,
+      "integers": 679,
+      "day": 680,
+      "sp": 681,
+      "integer": 682,
+      "<=": 683,
+      "inclu": 684,
+      "address": 685,
+      "uld": 686,
+      "character": 687,
+      "variable": 688,
+      "label": 689,
+      "script": 690,
+      "ull": 691,
+      "lst": 692,
+      "mult": 693,
+      "11": 694,
+      "employees": 695,
+      "sal": 696,
+      "pa": 697,
+      "has": 698,
+      "sign": 699,
+      "price": 700,
+      "password": 701,
+      "prints": 702,
+      "boo": 703,
+      "even": 704,
+      "spl": 705,
+      "feren": 706,
+      "15": 707,
+      "gro": 708,
+      "qui": 709,
+      "split": 710,
+      "remove": 711,
+      "},": 712,
+      "ill": 713,
+      "ks": 714,
+      "\"]": 715,
+      "ies": 716,
+      "ression": 717,
+      "salary": 718,
+      "100": 719,
+      "valid": 720,
+      "};": 721,
+      "read": 722,
+      "include": 723,
+      ")):": 724,
+      "ton": 725,
+      "display": 726,
+      "doub": 727,
+      "year": 728,
+      "make": 729,
+      "sh": 730,
+      "''": 731,
+      "cess": 732,
+      "=>": 733,
+      "any": 734,
+      "cont": 735,
+      "what": 736,
+      "store": 737,
+      "button": 738,
+      "sequ": 739,
+      "ces": 740,
+      "null": 741,
+      "ln": 742,
+      "double": 743,
+      "),": 744,
+      "lar": 745,
+      "ana": 746,
+      "ters": 747,
+      "br": 748,
+      "println": 749,
+      "customer": 750,
+      "spe": 751,
+      "cho": 752,
+      "err": 753,
+      "ps": 754,
+      "design": 755,
+      "list_": 756,
+      "rect": 757,
+      "ight": 758,
+      "differen": 759,
+      "30": 760,
+      "ans": 761,
+      "url": 762,
+      "base": 763,
+      "second": 764,
+      "']": 765,
+      "mal": 766,
+      "customers": 767,
+      "les": 768,
+      "statement": 769,
+      "su": 770,
+      "hav": 771,
+      "!=": 772,
+      "htt": 773,
+      "point": 774,
+      "ute": 775,
+      "tree": 776,
+      "fil": 777,
+      "implement": 778,
+      "will": 779,
+      "num2": 780,
+      "iz": 781,
+      "str1": 782,
+      "px": 783,
+      "none": 784,
+      "letter": 785,
+      "mid": 786,
+      "common": 787,
+      "enc": 788,
+      "num1": 789,
+      "join": 790,
+      "ens": 791,
+      "au": 792,
+      "ify": 793,
+      "binary": 794,
+      "tri": 795,
+      "ations": 796,
+      "over": 797,
+      "area": 798,
+      "format": 799,
+      "';": 800,
+      "wel": 801,
+      "my_list": 802,
+      "substring": 803,
+      "expression": 804,
+      "et": 805,
+      "maximum": 806,
+      "cor": 807,
+      "train": 808,
+      "ique": 809,
+      "other": 810,
+      "ator": 811,
+      "ize": 812,
+      "::": 813,
+      "50": 814,
+      "sequence": 815,
+      "->": 816,
+      "std": 817,
+      "str2": 818,
+      "doc": 819,
+      "frequ": 820,
+      "sty": 821,
+      "quest": 822,
+      "ked": 823,
+      "cat": 824,
+      "eld": 825,
+      "dig": 826,
+      "erage": 827,
+      "average": 828,
+      "equ": 829,
+      "enter": 830,
+      "users": 831,
+      "largest": 832,
+      "replace": 833,
+      "apple": 834,
+      "contains": 835,
+      "ist": 836,
+      "tar": 837,
+      "inser": 838,
+      "math": 839,
+      "insert": 840,
+      "pres": 841,
+      "pon": 842,
+      "stack": 843,
+      "():": 844,
+      "get_": 845,
+      "document": 846,
+      "field": 847,
+      "_dict": 848,
+      "hig": 849,
+      "sw": 850,
+      "employee": 851,
+      "great": 852,
+      "back": 853,
+      "structure": 854,
+      "style": 855,
+      "is_": 856,
+      "($": 857,
+      "ption": 858,
+      "respon": 859,
+      "sn": 860,
+      "pet": 861,
+      "unique": 862,
+      "list1": 863,
+      "city": 864,
+      "ry": 865,
+      "ending": 866,
+      "css": 867,
+      "lear": 868,
+      "fr": 869,
+      "have": 870,
+      "three": 871,
+      "flo": 872,
+      "datab": 873,
+      "lower": 874,
+      "present": 875,
+      "sco": 876,
+      "fact": 877,
+      "ww": 878,
+      "submit": 879,
+      "><": 880,
+      "target": 881,
+      "snip": 882,
+      "database": 883,
+      "oper": 884,
+      "){": 885,
+      "snippet": 886,
+      "led": 887,
+      "content": 888,
+      "ors": 889,
+      "tern": 890,
+      ").": 891,
+      "reg": 892,
+      "ular": 893,
+      "mess": 894,
+      "**": 895,
+      "[[": 896,
+      "ally": 897,
+      "request": 898,
+      "ant": 899,
+      "ild": 900,
+      "__init": 901,
+      "programm": 902,
+      "columns": 903,
+      "message": 904,
+      "__init__": 905,
+      "rea": 906,
+      "learn": 907,
+      "wid": 908,
+      "their": 909,
+      "edit": 910,
+      "greater": 911,
+      "eli": 912,
+      "bu": 913,
+      "pers": 914,
+      "most": 915,
+      "ating": 916,
+      "upper": 917,
+      "velo": 918,
+      "lete": 919,
+      "rec": 920,
+      "oc": 921,
+      "odd": 922,
+      "develo": 923,
+      "..": 924,
+      "lang": 925,
+      "width": 926,
+      "__name": 927,
+      "alph": 928,
+      "part": 929,
+      "linked": 930,
+      "elif": 931,
+      "__name__": 932,
+      "cout": 933,
+      "map": 934,
+      "names": 935,
+      "quick": 936,
+      "stance": 937,
+      "ates": 938,
+      "multip": 939,
+      "divis": 940,
+      "squ": 941,
+      "pat": 942,
+      "pop": 943,
+      "ugh": 944,
+      "brea": 945,
+      "then": 946,
+      "php": 947,
+      "!\"": 948,
+      "_numbers": 949,
+      "find_": 950,
+      "change": 951,
+      "parame": 952,
+      "uplic": 953,
+      "break": 954,
+      "args": 955,
+      "bas": 956,
+      "');": 957,
+      "pal": 958,
+      "__main": 959,
+      "__main__": 960,
+      "thro": 961,
+      "space": 962,
+      "]]": 963,
+      "ory": 964,
+      "([": 965,
+      "argument": 966,
+      "ont": 967,
+      "programming": 968,
+      "rows": 969,
+      "through": 970,
+      "echo": 971,
+      "'.": 972,
+      "_sum": 973,
+      "pattern": 974,
+      "side": 975,
+      "sho": 976,
+      "match": 977,
+      "fa": 978,
+      "abc": 979,
+      "month": 980,
+      "equal": 981,
+      "onent": 982,
+      "parse": 983,
+      "io": 984,
+      "ain": 985,
+      "{'": 986,
+      "://": 987,
+      "ban": 988,
+      "freq": 989,
+      "ec": 990,
+      "duplic": 991,
+      "x_": 992,
+      ">=": 993,
+      "ll": 994,
+      "curr": 995,
+      "person": 996,
+      "lay": 997,
+      "rad": 998,
+      "uage": 999,
+      "language": 1000,
+      "ef": 1001,
+      "font": 1002,
+      "top": 1003,
+      "when": 1004,
+      "ated": 1005,
+      "vect": 1006,
+      "mean": 1007,
+      "height": 1008,
+      "spec": 1009,
+      "ner": 1010,
+      "lex": 1011,
+      "containing": 1012,
+      "float": 1013,
+      "exec": 1014,
+      "provi": 1015,
+      "lication": 1016,
+      "term": 1017,
+      "curs": 1018,
+      "='": 1019,
+      "rome": 1020,
+      "extra": 1021,
+      "record": 1022,
+      "api": 1023,
+      "ency": 1024,
+      "same": 1025,
+      "come": 1026,
+      "such": 1027,
+      "16": 1028,
+      "45": 1029,
+      "mb": 1030,
+      "palind": 1031,
+      "more": 1032,
+      "should": 1033,
+      "orders": 1034,
+      "_array": 1035,
+      "inter": 1036,
+      "list2": 1037,
+      "]:": 1038,
+      "update": 1039,
+      "initial": 1040,
+      "car": 1041,
+      "ded": 1042,
+      "group": 1043,
+      "sm": 1044,
+      "develop": 1045,
+      "only": 1046,
+      "priv": 1047,
+      "123": 1048,
+      "students": 1049,
+      "((": 1050,
+      "post": 1051,
+      "});": 1052,
+      "{\"": 1053,
+      "who": 1054,
+      "palindrome": 1055,
+      "private": 1056,
+      "sing": 1057,
+      "delete": 1058,
+      "react": 1059,
+      "factor": 1060,
+      "ific": 1061,
+      "pair": 1062,
+      "vie": 1063,
+      "ground": 1064,
+      "{}": 1065,
+      "cending": 1066,
+      "tf": 1067,
+      "iterate": 1068,
+      "modif": 1069,
+      "products": 1070,
+      "mer": 1071,
+      "error": 1072,
+      "background": 1073,
+      "ca": 1074,
+      "angle": 1075,
+      "18": 1076,
+      "32": 1077,
+      "process": 1078,
+      "grade": 1079,
+      "ff": 1080,
+      "way": 1081,
+      "));": 1082,
+      "ork": 1083,
+      "of_": 1084,
+      "frequency": 1085,
+      "></": 1086,
+      "ten": 1087,
+      "ident": 1088,
+      "_str": 1089,
+      "auth": 1090,
+      "score": 1091,
+      "radi": 1092,
+      "sug": 1093,
+      "vector": 1094,
+      "compare": 1095,
+      "hand": 1096,
+      "component": 1097,
+      "min_": 1098,
+      "ding": 1099,
+      "extract": 1100,
+      "suggest": 1101,
+      "19": 1102,
+      "_arr": 1103,
+      "cli": 1104,
+      "banana": 1105,
+      "wo": 1106,
+      "to_": 1107,
+      "string1": 1108,
+      "exce": 1109,
+      "np": 1110,
+      "sol": 1111,
+      "phone": 1112,
+      "mar": 1113,
+      "trans": 1114,
+      "filter": 1115,
+      "s1": 1116,
+      "merge": 1117,
+      "lists": 1118,
+      "dog": 1119,
+      "pus": 1120,
+      "ses": 1121,
+      ")]": 1122,
+      "graph": 1123,
+      "abet": 1124,
+      "conne": 1125,
+      "alphabet": 1126,
+      "would": 1127,
+      "arrays": 1128,
+      "++;": 1129,
+      "called": 1130,
+      "position": 1131,
+      "doe": 1132,
+      "21": 1133,
+      "incre": 1134,
+      "erat": 1135,
+      "option": 1136,
+      "string2": 1137,
+      "perm": 1138,
+      "allow": 1139,
+      "ker": 1140,
+      "wer": 1141,
+      "keys": 1142,
+      "printf": 1143,
+      "varchar": 1144,
+      "https": 1145,
+      "go": 1146,
+      "hi": 1147,
+      "stre": 1148,
+      "represent": 1149,
+      "difference": 1150,
+      "stream": 1151,
+      "mysql": 1152,
+      "objects": 1153,
+      "ical": 1154,
+      "response": 1155,
+      "call": 1156,
+      "plain": 1157,
+      "correct": 1158,
+      "square": 1159,
+      "site": 1160,
+      "ref": 1161,
+      "mylist": 1162,
+      "ign": 1163,
+      "digits": 1164,
+      "fici": 1165,
+      "]);": 1166,
+      "s2": 1167,
+      "limit": 1168,
+      "fore": 1169,
+      "000": 1170,
+      "reversed": 1171,
+      "cap": 1172,
+      "ise": 1173,
+      "your": 1174,
+      "14": 1175,
+      "_number": 1176,
+      "db": 1177,
+      "hash": 1178,
+      "ol": 1179,
+      "run": 1180,
+      "gend": 1181,
+      "vowel": 1182,
+      "effici": 1183,
+      "factorial": 1184,
+      "/>": 1185,
+      "condition": 1186,
+      "radius": 1187,
+      "perform": 1188,
+      "comm": 1189,
+      "push": 1190,
+      "_words": 1191,
+      "df": 1192,
+      "explain": 1193,
+      "high": 1194,
+      "requi": 1195,
+      "formation": 1196,
+      "compute": 1197,
+      "_count": 1198,
+      "ow": 1199,
+      "them": 1200,
+      "letters": 1201,
+      "gender": 1202,
+      "ply": 1203,
+      "different": 1204,
+      "http": 1205,
+      "username": 1206,
+      "parameters": 1207,
+      "keras": 1208,
+      "information": 1209,
+      "variables": 1210,
+      "fl": 1211,
+      "bl": 1212,
+      "vers": 1213,
+      "book": 1214,
+      "rege": 1215,
+      "lean": 1216,
+      "records": 1217,
+      "efficient": 1218,
+      "pur": 1219,
+      "tag": 1220,
+      "24": 1221,
+      "iter": 1222,
+      "proper": 1223,
+      "mount": 1224,
+      "empty": 1225,
+      "reet": 1226,
+      "regex": 1227,
+      "ible": 1228,
+      "tax": 1229,
+      "website": 1230,
+      "identify": 1231,
+      "ative": 1232,
+      "ard": 1233,
+      "retri": 1234,
+      "ifi": 1235,
+      "ele": 1236,
+      "recurs": 1237,
+      "den": 1238,
+      "posit": 1239,
+      "ile": 1240,
+      "longest_": 1241,
+      "occurren": 1242,
+      "2d": 1243,
+      "bash": 1244,
+      "modify": 1245,
+      "amount": 1246,
+      "loc": 1247,
+      "sa": 1248,
+      "cs": 1249,
+      "y_": 1250,
+      "sed": 1251,
+      "regular": 1252,
+      "dataset": 1253,
+      "medi": 1254,
+      "multi": 1255,
+      "sum_": 1256,
+      "linear": 1257,
+      "swap": 1258,
+      "13": 1259,
+      "duplicates": 1260,
+      "\\.": 1261,
+      "inal": 1262,
+      "--------": 1263,
+      "operator": 1264,
+      "vowels": 1265,
+      "].": 1266,
+      "sample": 1267,
+      "based": 1268,
+      "learning": 1269,
+      "xx": 1270,
+      "digit": 1271,
+      "40": 1272,
+      "syn": 1273,
+      "like": 1274,
+      "proble": 1275,
+      "prev": 1276,
+      "problem": 1277,
+      "rc": 1278,
+      "define": 1279,
+      "())": 1280,
+      "welcome": 1281,
+      "]+": 1282,
+      "whe": 1283,
+      "found": 1284,
+      "iostream": 1285,
+      "──": 1286,
+      "arr1": 1287,
+      "sorting": 1288,
+      "colle": 1289,
+      "temperat": 1290,
+      "build": 1291,
+      "view": 1292,
+      "lock": 1293,
+      "server": 1294,
+      "lastname": 1295,
+      "ension": 1296,
+      "[-": 1297,
+      "need": 1298,
+      "permut": 1299,
+      "command": 1300,
+      "deci": 1301,
+      "comput": 1302,
+      "para": 1303,
+      "frame": 1304,
+      "also": 1305,
+      "complex": 1306,
+      "firstname": 1307,
+      "methods": 1308,
+      "uppercase": 1309,
+      "pi": 1310,
+      "rel": 1311,
+      "load": 1312,
+      "paragraph": 1313,
+      "activ": 1314,
+      "whether": 1315,
+      "23": 1316,
+      "eve": 1317,
+      "instance": 1318,
+      "ask": 1319,
+      "application": 1320,
+      "decimal": 1321,
+      "vis": 1322,
+      "lest": 1323,
+      "ascending": 1324,
+      "combin": 1325,
+      "href": 1326,
+      "smal": 1327,
+      "xml": 1328,
+      "new_": 1329,
+      "boolean": 1330,
+      "smallest": 1331,
+      "brow": 1332,
+      "without": 1333,
+      "path": 1334,
+      "author": 1335,
+      "hest": 1336,
+      "datetime": 1337,
+      "highest": 1338,
+      "h2": 1339,
+      "divisible": 1340,
+      "bug": 1341,
+      "remove_": 1342,
+      "<!": 1343,
+      "_index": 1344,
+      "za": 1345,
+      "depart": 1346,
+      "child": 1347,
+      "initialize": 1348,
+      "dep": 1349,
+      "department": 1350,
+      "action": 1351,
+      "clo": 1352,
+      "they": 1353,
+      "minimum": 1354,
+      "requests": 1355,
+      "arr2": 1356,
+      "try": 1357,
+      "ous": 1358,
+      "positive": 1359,
+      "af": 1360,
+      "ital": 1361,
+      "\",\"": 1362,
+      "country": 1363,
+      "queue": 1364,
+      "constructor": 1365,
+      "named": 1366,
+      "anagram": 1367,
+      "ized": 1368,
+      "&&": 1369,
+      "tup": 1370,
+      "orange": 1371,
+      "===": 1372,
+      "port": 1373,
+      "print_": 1374,
+      "click": 1375,
+      "bub": 1376,
+      "mem": 1377,
+      "ution": 1378,
+      "avg": 1379,
+      "desc": 1380,
+      "www": 1381,
+      "enum": 1382,
+      "exist": 1383,
+      "hold": 1384,
+      "bubble": 1385,
+      "memory": 1386,
+      "ural": 1387,
+      "link": 1388,
+      "lowercase": 1389,
+      "specific": 1390,
+      "mach": 1391,
+      "box": 1392,
+      "times": 1393,
+      "retrieve": 1394,
+      "_data": 1395,
+      "``": 1396,
+      "determ": 1397,
+      "file": 1398,
+      "appro": 1399,
+      "determine": 1400,
+      "17": 1401,
+      "dp": 1402,
+      "cel": 1403,
+      "dist": 1404,
+      "tail": 1405,
+      "pose": 1406,
+      "triangle": 1407,
+      "gin": 1408,
+      "ger": 1409,
+      "yy": 1410,
+      "0000": 1411,
+      "multiply": 1412,
+      "80": 1413,
+      "dr": 1414,
+      "piv": 1415,
+      "pivot": 1416,
+      "sup": 1417,
+      "inner": 1418,
+      "distance": 1419,
+      "both": 1420,
+      "bal": 1421,
+      "heading": 1422,
+      "machine": 1423,
+      "ures": 1424,
+      "about": 1425,
+      "counter": 1426,
+      "_num": 1427,
+      "cd": 1428,
+      "cate": 1429,
+      "der": 1430,
+      "generate_": 1431,
+      "diff": 1432,
+      "customer_id": 1433,
+      "blue": 1434,
+      "now": 1435,
+      "median": 1436,
+      "block": 1437,
+      "temperature": 1438,
+      "king": 1439,
+      "functions": 1440,
+      "ically": 1441,
+      "(*": 1442,
+      "da": 1443,
+      "eval": 1444,
+      "lev": 1445,
+      "layers": 1446,
+      "bar": 1447,
+      "ype": 1448,
+      "||": 1449,
+      "libr": 1450,
+      "neg": 1451,
+      "circ": 1452,
+      "${": 1453,
+      "n2": 1454,
+      "iver": 1455,
+      "tect": 1456,
+      "days": 1457,
+      "ax": 1458,
+      "jan": 1459,
+      "york": 1460,
+      "feat": 1461,
+      "predict": 1462,
+      "'''": 1463,
+      "syntax": 1464,
+      "man": 1465,
+      "zer": 1466,
+      "uce": 1467,
+      "ited": 1468,
+      "soup": 1469,
+      "n1": 1470,
+      "repe": 1471,
+      "charat": 1472,
+      "fields": 1473,
+      "does": 1474,
+      "attri": 1475,
+      "heap": 1476,
+      "mod": 1477,
+      "doct": 1478,
+      "255": 1479,
+      "pairs": 1480,
+      "celsi": 1481,
+      "prim": 1482,
+      "after": 1483,
+      "driver": 1484,
+      "opt": 1485,
+      "sk": 1486,
+      "rest": 1487,
+      "chars": 1488,
+      "capital": 1489,
+      "!</": 1490,
+      "\"))": 1491,
+      "22": 1492,
+      "lot": 1493,
+      "ket": 1494,
+      "simple": 1495,
+      "access": 1496,
+      "orig": 1497,
+      "less": 1498,
+      "++){": 1499,
+      "descri": 1500,
+      "28": 1501,
+      "numpy": 1502,
+      "connect": 1503,
+      "collection": 1504,
+      "90": 1505,
+      "(\"%": 1506,
+      "direct": 1507,
+      "single": 1508,
+      "attribut": 1509,
+      ":</": 1510,
+      "nav": 1511,
+      "num_": 1512,
+      "1000": 1513,
+      "(),": 1514,
+      "categor": 1515,
+      "doctype": 1516,
+      "celsius": 1517,
+      "sible": 1518,
+      "negative": 1519,
+      "dim": 1520,
+      "_sort": 1521,
+      "show": 1522,
+      "activation": 1523,
+      "'))": 1524,
+      "ast": 1525,
+      "fix": 1526,
+      "power": 1527,
+      "smith": 1528,
+      "allows": 1529,
+      "optim": 1530,
+      "_to_": 1531,
+      "aries": 1532,
+      "60": 1533,
+      "pd": 1534,
+      "ves": 1535,
+      "ility": 1536,
+      "addition": 1537,
+      "books": 1538,
+      "choice": 1539,
+      "execute": 1540,
+      "handle": 1541,
+      "fit": 1542,
+      "ning": 1543,
+      "she": 1544,
+      "ule": 1545,
+      "copy": 1546,
+      "below": 1547,
+      "classify": 1548,
+      "results": 1549,
+      "weight": 1550,
+      "dense": 1551,
+      "describe": 1552,
+      "vice": 1553,
+      "aly": 1554,
+      "cost": 1555,
+      "fox": 1556,
+      "compile": 1557,
+      "ault": 1558,
+      "flow": 1559,
+      "ple": 1560,
+      "z0": 1561,
+      "detect": 1562,
+      "default": 1563,
+      "count_": 1564,
+      "provided": 1565,
+      "occurrences": 1566,
+      "brown": 1567,
+      "zero": 1568,
+      "]{": 1569,
+      "hren": 1570,
+      "99": 1571,
+      "eng": 1572,
+      "atest": 1573,
+      "permutations": 1574,
+      "})": 1575,
+      "ulation": 1576,
+      "heit": 1577,
+      "_date": 1578,
+      "begin": 1579,
+      "original": 1580,
+      "netw": 1581,
+      "total_": 1582,
+      "increment": 1583,
+      "complexity": 1584,
+      "hrenheit": 1585,
+      "plot": 1586,
+      "there": 1587,
+      "male": 1588,
+      "foo": 1589,
+      "lamb": 1590,
+      "fru": 1591,
+      "namespace": 1592,
+      "<?": 1593,
+      "scan": 1594,
+      "indi": 1595,
+      "eric": 1596,
+      "tok": 1597,
+      "dio": 1598,
+      "','": 1599,
+      "arguments": 1600,
+      ".\"": 1601,
+      "ject": 1602,
+      "analy": 1603,
+      "detail": 1604,
+      "sec": 1605,
+      "cour": 1606,
+      "cept": 1607,
+      "().": 1608,
+      "plt": 1609,
+      "traverse": 1610,
+      ")-": 1611,
+      "78": 1612,
+      "pand": 1613,
+      "rate": 1614,
+      "debug": 1615,
+      "sales": 1616,
+      "]))": 1617,
+      "jum": 1618,
+      "sof": 1619,
+      "another": 1620,
+      "\":\"": 1621,
+      "frequent": 1622,
+      "(*)": 1623,
+      "64": 1624,
+      "sc": 1625,
+      "rewrite": 1626,
+      "tact": 1627,
+      "adding": 1628,
+      "series": 1629,
+      "checks": 1630,
+      "points": 1631,
+      "encry": 1632,
+      "...": 1633,
+      "flat": 1634,
+      "pandas": 1635,
+      "nor": 1636,
+      "nodes": 1637,
+      "fahrenheit": 1638,
+      "ide": 1639,
+      "assign": 1640,
+      "header": 1641,
+      "library": 1642,
+      "circle": 1643,
+      "lambda": 1644,
+      "seen": 1645,
+      "separ": 1646,
+      "peop": 1647,
+      "level": 1648,
+      "people": 1649,
+      "rev": 1650,
+      "comment": 1651,
+      "status": 1652,
+      "multiple": 1653,
+      "location": 1654,
+      "evalu": 1655,
+      "[:": 1656,
+      "_length": 1657,
+      "ares": 1658,
+      "inct": 1659,
+      "anim": 1660,
+      "pri": 1661,
+      "validate": 1662,
+      "except": 1663,
+      ".</": 1664,
+      "55": 1665,
+      "cer": 1666,
+      "new_list": 1667,
+      "vol": 1668,
+      "distinct": 1669,
+      "_elements": 1670,
+      "stdio": 1671,
+      "until": 1672,
+      "outputs": 1673,
+      "parameter": 1674,
+      "foreach": 1675,
+      "details": 1676,
+      "ual": 1677,
+      "ved": 1678,
+      "wind": 1679,
+      "my_dict": 1680,
+      "2020": 1681,
+      "mong": 1682,
+      "').": 1683,
+      "ful": 1684,
+      "(){": 1685,
+      "counts": 1686,
+      "descript": 1687,
+      "span": 1688,
+      "small": 1689,
+      "ified": 1690,
+      "_set": 1691,
+      "ep": 1692,
+      "gcd": 1693,
+      "func": 1694,
+      "endl": 1695,
+      "::-": 1696,
+      "multiplication": 1697,
+      "basic": 1698,
+      "200": 1699,
+      "dataframe": 1700,
+      "possible": 1701,
+      "correspon": 1702,
+      "[::-": 1703,
+      "street": 1704,
+      "ong": 1705,
+      "player": 1706,
+      "exception": 1707,
+      "balance": 1708,
+      "_value": 1709,
+      "pare": 1710,
+      "tom": 1711,
+      "cell": 1712,
+      "very": 1713,
+      "ensor": 1714,
+      "recursive": 1715,
+      "-=": 1716,
+      "asci": 1717,
+      "within": 1718,
+      "required": 1719,
+      "35": 1720,
+      "_of_": 1721,
+      "ape": 1722,
+      "last_name": 1723,
+      "jane": 1724,
+      "ascii": 1725,
+      "iment": 1726,
+      "zy": 1727,
+      "zip": 1728,
+      "decl": 1729,
+      "[],": 1730,
+      "open": 1731,
+      "primes": 1732,
+      "contact": 1733,
+      "is_prime": 1734,
+      "456": 1735,
+      "network": 1736,
+      "#!": 1737,
+      "?>": 1738,
+      "ird": 1739,
+      "elem": 1740,
+      "primary": 1741,
+      "description": 1742,
+      "corresponding": 1743,
+      "border": 1744,
+      "tch": 1745,
+      "ert": 1746,
+      "placehold": 1747,
+      "34": 1748,
+      "fin": 1749,
+      "ima": 1750,
+      "asses": 1751,
+      "some": 1752,
+      "accur": 1753,
+      "\").": 1754,
+      "sizeof": 1755,
+      "population": 1756,
+      "x_train": 1757,
+      "close": 1758,
+      "#!/": 1759,
+      "five": 1760,
+      "local": 1761,
+      "byid": 1762,
+      "randint": 1763,
+      "fetch": 1764,
+      "displays": 1765,
+      "izer": 1766,
+      "execut": 1767,
+      "version": 1768,
+      "flatten": 1769,
+      "mis": 1770,
+      "uses": 1771,
+      "sentiment": 1772,
+      "calculate_": 1773,
+      "whose": 1774,
+      "dimension": 1775,
+      "'])": 1776,
+      "<-": 1777,
+      "ia": 1778,
+      "nth": 1779,
+      "wn": 1780,
+      "cial": 1781,
+      "compo": 1782,
+      "provide": 1783,
+      "marks": 1784,
+      "csv": 1785,
+      "encrypt": 1786,
+      "placeholder": 1787,
+      ":\",": 1788,
+      "center": 1789,
+      "purpose": 1790,
+      "33": 1791,
+      "ient": 1792,
+      "stand": 1793,
+      "hel": 1794,
+      "classes": 1795,
+      "inputs": 1796,
+      "connection": 1797,
+      "hex": 1798,
+      "listen": 1799,
+      "ends": 1800,
+      "best": 1801,
+      "add_": 1802,
+      "host": 1803,
+      "first_name": 1804,
+      "depth": 1805,
+      "sklearn": 1806,
+      "normal": 1807,
+      "window": 1808,
+      "paren": 1809,
+      ":]": 1810,
+      "ag": 1811,
+      "rub": 1812,
+      "concat": 1813,
+      "pear": 1814,
+      "ily": 1815,
+      "ruby": 1816,
+      "({": 1817,
+      "27": 1818,
+      "xy": 1819,
+      "stor": 1820,
+      "itch": 1821,
+      "coding": 1822,
+      "defin": 1823,
+      "white": 1824,
+      "current_": 1825,
+      "ization": 1826,
+      "\"}": 1827,
+      "non": 1828,
+      "was": 1829,
+      "input_string": 1830,
+      "[];": 1831,
+      "container": 1832,
+      "quicksort": 1833,
+      "ries": 1834,
+      "event": 1835,
+      "fast": 1836,
+      "accurac": 1837,
+      "section": 1838,
+      "work": 1839,
+      "gener": 1840,
+      "switch": 1841,
+      "squares": 1842,
+      ".\")": 1843,
+      "eas": 1844,
+      "lazy": 1845,
+      "specified": 1846,
+      "26": 1847,
+      "ber": 1848,
+      "thread": 1849,
+      "models": 1850,
+      "gle": 1851,
+      "ties": 1852,
+      "antit": 1853,
+      "rot": 1854,
+      "quantit": 1855,
+      "tech": 1856,
+      "selector": 1857,
+      "properties": 1858,
+      "_table": 1859,
+      "every": 1860,
+      "writ": 1861,
+      "move": 1862,
+      "four": 1863,
+      "acc": 1864,
+      "duplicate": 1865,
+      ".\"\"\"": 1866,
+      "face": 1867,
+      "mi": 1868,
+      "tk": 1869,
+      "encode": 1870,
+      "ift": 1871,
+      "finds": 1872,
+      "list_of_": 1873,
+      "certain": 1874,
+      "quantity": 1875,
+      "elementbyid": 1876,
+      "table_name": 1877,
+      "getelementbyid": 1878,
+      "''.": 1879,
+      "most_": 1880,
+      "dimensional": 1881,
+      "!\");": 1882,
+      "cket": 1883,
+      "hal": 1884,
+      "ability": 1885,
+      "account": 1886,
+      "computer": 1887,
+      "course": 1888,
+      "done": 1889,
+      "ok": 1890,
+      "tensor": 1891,
+      "down": 1892,
+      "job": 1893,
+      "starting": 1894,
+      "_idx": 1895,
+      "shape": 1896,
+      "midd": 1897,
+      "_1": 1898,
+      "greet": 1899,
+      "pun": 1900,
+      "descending": 1901,
+      "errors": 1902,
+      "insertion": 1903,
+      "solve": 1904,
+      "middle": 1905,
+      "fla": 1906,
+      "ting": 1907,
+      "creating": 1908,
+      "tered": 1909,
+      "greatest": 1910,
+      "bob": 1911,
+      "hour": 1912,
+      "solution": 1913,
+      "defg": 1914,
+      "ages": 1915,
+      "render": 1916,
+      "sqr": 1917,
+      "min_idx": 1918,
+      "filtered": 1919,
+      "transform": 1920,
+      "animal": 1921,
+      "_nums": 1922,
+      "wise": 1923,
+      "zz": 1924,
+      "pect": 1925,
+      "calculator": 1926,
+      "ango": 1927,
+      "please": 1928,
+      "!\")": 1929,
+      "36": 1930,
+      "dd": 1931,
+      "sets": 1932,
+      "special": 1933,
+      "matches": 1934,
+      "token": 1935,
+      "accuracy": 1936,
+      "flag": 1937,
+      "bot": 1938,
+      "termin": 1939,
+      "types": 1940,
+      "service": 1941,
+      "test_": 1942,
+      "task": 1943,
+      "org": 1944,
+      "bold": 1945,
+      "home": 1946,
+      "random_": 1947,
+      "ifier": 1948,
+      "evaluate": 1949,
+      ";\">": 1950,
+      "cy": 1951,
+      "est": 1952,
+      "orient": 1953,
+      "today": 1954,
+      "lish": 1955,
+      "movie": 1956,
+      "contin": 1957,
+      "x_test": 1958,
+      "relu": 1959,
+      "attributes": 1960,
+      "aut": 1961,
+      "ping": 1962,
+      "ential": 1963,
+      "keyword": 1964,
+      "pher": 1965,
+      "scanner": 1966,
+      "sqrt": 1967,
+      "oriented": 1968,
+      "jk": 1969,
+      "mil": 1970,
+      "third": 1971,
+      "align": 1972,
+      "urce": 1973,
+      "neural": 1974,
+      "beaut": 1975,
+      "my_": 1976,
+      "lines": 1977,
+      "webpage": 1978,
+      "longest_word": 1979,
+      "anagrams": 1980,
+      "tuple": 1981,
+      "tensorflow": 1982,
+      "cent": 1983,
+      "ek": 1984,
+      "alert": 1985,
+      "iful": 1986,
+      "subarray": 1987,
+      "algorithms": 1988,
+      "reduce": 1989,
+      "erry": 1990,
+      "super": 1991,
+      "beautiful": 1992,
+      "*/": 1993,
+      "70": 1994,
+      "aw": 1995,
+      "mm": 1996,
+      "alice": 1997,
+      "isprime": 1998,
+      "chase": 1999
+    },
+    "merges": [
+      [
+        "i",
+        "n"
+      ],
+      [
+        "t",
+        "h"
+      ],
+      [
+        "s",
+        "t"
+      ],
+      [
+        "r",
+        "e"
+      ],
+      [
+        "e",
+        "r"
+      ],
+      [
+        "e",
+        "n"
+      ],
+      [
+        "o",
+        "r"
+      ],
+      [
+        "a",
+        "t"
+      ],
+      [
+        "E",
+        "N"
+      ],
+      [
+        "EN",
+        "D"
+      ],
+      [
+        "o",
+        "n"
+      ],
+      [
+        "a",
+        "r"
+      ],
+      [
+        "th",
+        "e"
+      ],
+      [
+        "a",
+        "n"
+      ],
+      [
+        "l",
+        "e"
+      ],
+      [
+        "in",
+        "g"
+      ],
+      [
+        "d",
+        "e"
+      ],
+      [
+        "u",
+        "m"
+      ],
+      [
+        "s",
+        "e"
+      ],
+      [
+        "a",
+        "l"
+      ],
+      [
+        "i",
+        "t"
+      ],
+      [
+        "c",
+        "t"
+      ],
+      [
+        "t",
+        "o"
+      ],
+      [
+        "st",
+        "r"
+      ],
+      [
+        "in",
+        "t"
+      ],
+      [
+        "c",
+        "o"
+      ],
+      [
+        "m",
+        "e"
+      ],
+      [
+        "l",
+        "i"
+      ],
+      [
+        "p",
+        "r"
+      ],
+      [
+        "u",
+        "r"
+      ],
+      [
+        "n",
+        "um"
+      ],
+      [
+        "g",
+        "e"
+      ],
+      [
+        "at",
+        "e"
+      ],
+      [
+        "ar",
+        "r"
+      ],
+      [
+        "o",
+        "f"
+      ],
+      [
+        "i",
+        "on"
+      ],
+      [
+        "en",
+        "t"
+      ],
+      [
+        "u",
+        "t"
+      ],
+      [
+        "i",
+        "s"
+      ],
+      [
+        "str",
+        "ing"
+      ],
+      [
+        "f",
+        "or"
+      ],
+      [
+        "l",
+        "o"
+      ],
+      [
+        "c",
+        "h"
+      ],
+      [
+        "an",
+        "d"
+      ],
+      [
+        "u",
+        "n"
+      ],
+      [
+        "a",
+        "s"
+      ],
+      [
+        "re",
+        "t"
+      ],
+      [
+        "ur",
+        "n"
+      ],
+      [
+        "ret",
+        "urn"
+      ],
+      [
+        "i",
+        "f"
+      ],
+      [
+        "li",
+        "st"
+      ],
+      [
+        "a",
+        "me"
+      ],
+      [
+        "r",
+        "o"
+      ],
+      [
+        "a",
+        "y"
+      ],
+      [
+        "i",
+        "v"
+      ],
+      [
+        ")",
+        ":"
+      ],
+      [
+        "er",
+        "s"
+      ],
+      [
+        "m",
+        "p"
+      ],
+      [
+        "n",
+        "ame"
+      ],
+      [
+        "num",
+        "b"
+      ],
+      [
+        "m",
+        "a"
+      ],
+      [
+        "c",
+        "e"
+      ],
+      [
+        "pr",
+        "int"
+      ],
+      [
+        "it",
+        "e"
+      ],
+      [
+        "<",
+        "/"
+      ],
+      [
+        "u",
+        "l"
+      ],
+      [
+        "c",
+        "on"
+      ],
+      [
+        "e",
+        "x"
+      ],
+      [
+        "h",
+        "e"
+      ],
+      [
+        "ct",
+        "ion"
+      ],
+      [
+        "a",
+        "b"
+      ],
+      [
+        "u",
+        "e"
+      ],
+      [
+        "arr",
+        "ay"
+      ],
+      [
+        "or",
+        "d"
+      ],
+      [
+        "a",
+        "d"
+      ],
+      [
+        "de",
+        "f"
+      ],
+      [
+        ")",
+        ";"
+      ],
+      [
+        "m",
+        "ent"
+      ],
+      [
+        "re",
+        "s"
+      ],
+      [
+        "c",
+        "re"
+      ],
+      [
+        "i",
+        "d"
+      ],
+      [
+        "cre",
+        "ate"
+      ],
+      [
+        "a",
+        "ge"
+      ],
+      [
+        "u",
+        "s"
+      ],
+      [
+        "pr",
+        "o"
+      ],
+      [
+        "r",
+        "a"
+      ],
+      [
+        "r",
+        "i"
+      ],
+      [
+        "f",
+        "un"
+      ],
+      [
+        "p",
+        "ut"
+      ],
+      [
+        "l",
+        "en"
+      ],
+      [
+        "u",
+        "b"
+      ],
+      [
+        "fun",
+        "ction"
+      ],
+      [
+        "v",
+        "al"
+      ],
+      [
+        "k",
+        "e"
+      ],
+      [
+        "or",
+        "t"
+      ],
+      [
+        "g",
+        "iv"
+      ],
+      [
+        "w",
+        "r"
+      ],
+      [
+        "giv",
+        "en"
+      ],
+      [
+        "i",
+        "th"
+      ],
+      [
+        "wr",
+        "ite"
+      ],
+      [
+        "ro",
+        "m"
+      ],
+      [
+        "q",
+        "u"
+      ],
+      [
+        "h",
+        "t"
+      ],
+      [
+        "f",
+        "rom"
+      ],
+      [
+        "le",
+        "ment"
+      ],
+      [
+        "a",
+        "v"
+      ],
+      [
+        "f",
+        "i"
+      ],
+      [
+        "numb",
+        "er"
+      ],
+      [
+        "c",
+        "l"
+      ],
+      [
+        "d",
+        "at"
+      ],
+      [
+        "1",
+        "0"
+      ],
+      [
+        "\"",
+        ","
+      ],
+      [
+        "as",
+        "s"
+      ],
+      [
+        "l",
+        "lo"
+      ],
+      [
+        "m",
+        "o"
+      ],
+      [
+        "th",
+        "at"
+      ],
+      [
+        "w",
+        "ord"
+      ],
+      [
+        "co",
+        "de"
+      ],
+      [
+        "o",
+        "ut"
+      ],
+      [
+        "e",
+        "l"
+      ],
+      [
+        "e",
+        "d"
+      ],
+      [
+        "a",
+        "p"
+      ],
+      [
+        "e",
+        "lement"
+      ],
+      [
+        "ab",
+        "le"
+      ],
+      [
+        "d",
+        "i"
+      ],
+      [
+        "n",
+        "o"
+      ],
+      [
+        "dat",
+        "a"
+      ],
+      [
+        "numb",
+        "ers"
+      ],
+      [
+        "ch",
+        "ar"
+      ],
+      [
+        "(",
+        ")"
+      ],
+      [
+        "t",
+        "w"
+      ],
+      [
+        "'",
+        ","
+      ],
+      [
+        "ex",
+        "t"
+      ],
+      [
+        "p",
+        "t"
+      ],
+      [
+        "n",
+        "e"
+      ],
+      [
+        "t",
+        "a"
+      ],
+      [
+        "s",
+        "um"
+      ],
+      [
+        "p",
+        "e"
+      ],
+      [
+        "al",
+        "l"
+      ],
+      [
+        "w",
+        "h"
+      ],
+      [
+        "val",
+        "ue"
+      ],
+      [
+        "le",
+        "t"
+      ],
+      [
+        "=",
+        "="
+      ],
+      [
+        "un",
+        "t"
+      ],
+      [
+        "en",
+        "d"
+      ],
+      [
+        "i",
+        "l"
+      ],
+      [
+        "=",
+        "\""
+      ],
+      [
+        "an",
+        "ge"
+      ],
+      [
+        "c",
+        "k"
+      ],
+      [
+        "g",
+        "ra"
+      ],
+      [
+        "v",
+        "er"
+      ],
+      [
+        "ul",
+        "t"
+      ],
+      [
+        "b",
+        "e"
+      ],
+      [
+        "w",
+        "ith"
+      ],
+      [
+        "e",
+        "s"
+      ],
+      [
+        "f",
+        "o"
+      ],
+      [
+        "/",
+        "/"
+      ],
+      [
+        "p",
+        "y"
+      ],
+      [
+        "in",
+        "d"
+      ],
+      [
+        "cl",
+        "ass"
+      ],
+      [
+        "p",
+        "l"
+      ],
+      [
+        "o",
+        "m"
+      ],
+      [
+        "(",
+        "\""
+      ],
+      [
+        "t",
+        "r"
+      ],
+      [
+        "a",
+        "re"
+      ],
+      [
+        "s",
+        "i"
+      ],
+      [
+        "co",
+        "unt"
+      ],
+      [
+        "at",
+        "ion"
+      ],
+      [
+        "ma",
+        "x"
+      ],
+      [
+        "in",
+        "put"
+      ],
+      [
+        "b",
+        "o"
+      ],
+      [
+        "\"",
+        "\""
+      ],
+      [
+        "li",
+        "c"
+      ],
+      [
+        "d",
+        "o"
+      ],
+      [
+        "s",
+        "ort"
+      ],
+      [
+        "se",
+        "l"
+      ],
+      [
+        "j",
+        "av"
+      ],
+      [
+        "sel",
+        "f"
+      ],
+      [
+        "t",
+        "able"
+      ],
+      [
+        "m",
+        "l"
+      ],
+      [
+        "p",
+        "o"
+      ],
+      [
+        "a",
+        "ct"
+      ],
+      [
+        "_",
+        "_"
+      ],
+      [
+        "r",
+        "ange"
+      ],
+      [
+        "py",
+        "th"
+      ],
+      [
+        "t",
+        "d"
+      ],
+      [
+        "pyth",
+        "on"
+      ],
+      [
+        "th",
+        "is"
+      ],
+      [
+        "m",
+        "y"
+      ],
+      [
+        "i",
+        "c"
+      ],
+      [
+        "t",
+        "e"
+      ],
+      [
+        "gra",
+        "m"
+      ],
+      [
+        "u",
+        "p"
+      ],
+      [
+        "c",
+        "ri"
+      ],
+      [
+        "ge",
+        "t"
+      ],
+      [
+        "f",
+        "ind"
+      ],
+      [
+        "ht",
+        "ml"
+      ],
+      [
+        ")",
+        ")"
+      ],
+      [
+        "ad",
+        "d"
+      ],
+      [
+        "ar",
+        "y"
+      ],
+      [
+        "len",
+        "g"
+      ],
+      [
+        "leng",
+        "th"
+      ],
+      [
+        "s",
+        "o"
+      ],
+      [
+        "co",
+        "l"
+      ],
+      [
+        "res",
+        "ult"
+      ],
+      [
+        "tw",
+        "o"
+      ],
+      [
+        "cri",
+        "pt"
+      ],
+      [
+        "i",
+        "me"
+      ],
+      [
+        "pro",
+        "gram"
+      ],
+      [
+        "t",
+        "er"
+      ],
+      [
+        "re",
+        "n"
+      ],
+      [
+        "+",
+        "+"
+      ],
+      [
+        "u",
+        "ct"
+      ],
+      [
+        "ap",
+        "p"
+      ],
+      [
+        "c",
+        "ur"
+      ],
+      [
+        "i",
+        "mp"
+      ],
+      [
+        "v",
+        "e"
+      ],
+      [
+        "llo",
+        "w"
+      ],
+      [
+        "se",
+        "le"
+      ],
+      [
+        "_",
+        "list"
+      ],
+      [
+        "a",
+        "se"
+      ],
+      [
+        "ne",
+        "w"
+      ],
+      [
+        "-",
+        "-"
+      ],
+      [
+        "[",
+        "]"
+      ],
+      [
+        "c",
+        "i"
+      ],
+      [
+        "\"",
+        ":"
+      ],
+      [
+        "ite",
+        "m"
+      ],
+      [
+        "co",
+        "mp"
+      ],
+      [
+        "sele",
+        "ct"
+      ],
+      [
+        "fo",
+        "llow"
+      ],
+      [
+        "t",
+        "ext"
+      ],
+      [
+        "for",
+        "m"
+      ],
+      [
+        "t",
+        "y"
+      ],
+      [
+        "wh",
+        "i"
+      ],
+      [
+        "p",
+        "er"
+      ],
+      [
+        "l",
+        "d"
+      ],
+      [
+        "out",
+        "put"
+      ],
+      [
+        "se",
+        "t"
+      ],
+      [
+        "p",
+        "ub"
+      ],
+      [
+        "follow",
+        "ing"
+      ],
+      [
+        "b",
+        "y"
+      ],
+      [
+        "s",
+        "s"
+      ],
+      [
+        "ke",
+        "y"
+      ],
+      [
+        "pub",
+        "lic"
+      ],
+      [
+        "c",
+        "al"
+      ],
+      [
+        "he",
+        "llo"
+      ],
+      [
+        "us",
+        "ing"
+      ],
+      [
+        "r",
+        "and"
+      ],
+      [
+        "h",
+        "o"
+      ],
+      [
+        "a",
+        "c"
+      ],
+      [
+        "j",
+        "o"
+      ],
+      [
+        "er",
+        "ate"
+      ],
+      [
+        "s",
+        "ub"
+      ],
+      [
+        "y",
+        "e"
+      ],
+      [
+        "'",
+        ":"
+      ],
+      [
+        "u",
+        "se"
+      ],
+      [
+        "p",
+        "ar"
+      ],
+      [
+        "co",
+        "m"
+      ],
+      [
+        "w",
+        "or"
+      ],
+      [
+        "he",
+        "ad"
+      ],
+      [
+        "el",
+        "se"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "i",
+        "g"
+      ],
+      [
+        "s",
+        "q"
+      ],
+      [
+        "d",
+        "iv"
+      ],
+      [
+        "on",
+        "e"
+      ],
+      [
+        "d",
+        "ate"
+      ],
+      [
+        "element",
+        "s"
+      ],
+      [
+        "p",
+        "h"
+      ],
+      [
+        "g",
+        "en"
+      ],
+      [
+        "qu",
+        "er"
+      ],
+      [
+        "imp",
+        "ort"
+      ],
+      [
+        "+",
+        "="
+      ],
+      [
+        "quer",
+        "y"
+      ],
+      [
+        "rand",
+        "om"
+      ],
+      [
+        "en",
+        "ce"
+      ],
+      [
+        "o",
+        "b"
+      ],
+      [
+        "no",
+        "t"
+      ],
+      [
+        "sq",
+        "l"
+      ],
+      [
+        "in",
+        "e"
+      ],
+      [
+        "no",
+        "de"
+      ],
+      [
+        "word",
+        "s"
+      ],
+      [
+        "c",
+        "an"
+      ],
+      [
+        "v",
+        "ar"
+      ],
+      [
+        "o",
+        "d"
+      ],
+      [
+        "t",
+        "it"
+      ],
+      [
+        "ge",
+        "st"
+      ],
+      [
+        "z",
+        "e"
+      ],
+      [
+        "int",
+        "e"
+      ],
+      [
+        "]",
+        ","
+      ],
+      [
+        "wor",
+        "ld"
+      ],
+      [
+        "(",
+        "'"
+      ],
+      [
+        "in",
+        "de"
+      ],
+      [
+        "r",
+        "st"
+      ],
+      [
+        "o",
+        "p"
+      ],
+      [
+        "ma",
+        "in"
+      ],
+      [
+        "as",
+        "cript"
+      ],
+      [
+        "jav",
+        "ascript"
+      ],
+      [
+        "i",
+        "m"
+      ],
+      [
+        "\"",
+        ">"
+      ],
+      [
+        "inde",
+        "x"
+      ],
+      [
+        "ro",
+        "w"
+      ],
+      [
+        "char",
+        "act"
+      ],
+      [
+        "ty",
+        "pe"
+      ],
+      [
+        "res",
+        "s"
+      ],
+      [
+        "ob",
+        "j"
+      ],
+      [
+        "gen",
+        "erate"
+      ],
+      [
+        "inte",
+        "g"
+      ],
+      [
+        "e",
+        "mp"
+      ],
+      [
+        "e",
+        "ct"
+      ],
+      [
+        "fi",
+        "rst"
+      ],
+      [
+        "u",
+        "st"
+      ],
+      [
+        "str",
+        "uct"
+      ],
+      [
+        "\"",
+        ")"
+      ],
+      [
+        "he",
+        "re"
+      ],
+      [
+        "w",
+        "e"
+      ],
+      [
+        "tit",
+        "le"
+      ],
+      [
+        "m",
+        "in"
+      ],
+      [
+        "++",
+        ")"
+      ],
+      [
+        "cal",
+        "c"
+      ],
+      [
+        "l",
+        "a"
+      ],
+      [
+        "d",
+        "y"
+      ],
+      [
+        "m",
+        "at"
+      ],
+      [
+        "a",
+        "ch"
+      ],
+      [
+        "i",
+        "p"
+      ],
+      [
+        "ord",
+        "er"
+      ],
+      [
+        "string",
+        "s"
+      ],
+      [
+        "ver",
+        "se"
+      ],
+      [
+        "de",
+        "l"
+      ],
+      [
+        "g",
+        "or"
+      ],
+      [
+        "v",
+        "o"
+      ],
+      [
+        "us",
+        "er"
+      ],
+      [
+        "calc",
+        "ul"
+      ],
+      [
+        "mp",
+        "le"
+      ],
+      [
+        "2",
+        "0"
+      ],
+      [
+        "re",
+        "e"
+      ],
+      [
+        "]",
+        ";"
+      ],
+      [
+        "lo",
+        "g"
+      ],
+      [
+        "s",
+        "y"
+      ],
+      [
+        "ta",
+        "in"
+      ],
+      [
+        "a",
+        "ce"
+      ],
+      [
+        "lo",
+        "w"
+      ],
+      [
+        "ch",
+        "e"
+      ],
+      [
+        "\"\"",
+        "\""
+      ],
+      [
+        "jav",
+        "a"
+      ],
+      [
+        "q",
+        "ue"
+      ],
+      [
+        "]",
+        ")"
+      ],
+      [
+        "bo",
+        "dy"
+      ],
+      [
+        "obj",
+        "ect"
+      ],
+      [
+        "t",
+        "ime"
+      ],
+      [
+        "mo",
+        "del"
+      ],
+      [
+        "h",
+        "n"
+      ],
+      [
+        "y",
+        "o"
+      ],
+      [
+        "c",
+        "ust"
+      ],
+      [
+        "s",
+        "er"
+      ],
+      [
+        "jo",
+        "hn"
+      ],
+      [
+        "st",
+        "e"
+      ],
+      [
+        "f",
+        "e"
+      ],
+      [
+        "cust",
+        "om"
+      ],
+      [
+        "i",
+        "ce"
+      ],
+      [
+        "cur",
+        "ren"
+      ],
+      [
+        "ta",
+        "ke"
+      ],
+      [
+        "emp",
+        "lo"
+      ],
+      [
+        "tr",
+        "ue"
+      ],
+      [
+        "w",
+        "here"
+      ],
+      [
+        "emplo",
+        "ye"
+      ],
+      [
+        "m",
+        "on"
+      ],
+      [
+        "ith",
+        "m"
+      ],
+      [
+        "s",
+        "ent"
+      ],
+      [
+        "gor",
+        "ithm"
+      ],
+      [
+        "re",
+        "verse"
+      ],
+      [
+        "al",
+        "gorithm"
+      ],
+      [
+        "che",
+        "ck"
+      ],
+      [
+        "a",
+        "mple"
+      ],
+      [
+        "it",
+        "y"
+      ],
+      [
+        "app",
+        "end"
+      ],
+      [
+        "calcul",
+        "ate"
+      ],
+      [
+        "lo",
+        "op"
+      ],
+      [
+        "i",
+        "r"
+      ],
+      [
+        "con",
+        "tain"
+      ],
+      [
+        "ma",
+        "il"
+      ],
+      [
+        "'",
+        ")"
+      ],
+      [
+        "num",
+        "s"
+      ],
+      [
+        "iv",
+        "e"
+      ],
+      [
+        "whi",
+        "le"
+      ],
+      [
+        "d",
+        "if"
+      ],
+      [
+        "o",
+        "t"
+      ],
+      [
+        "u",
+        "d"
+      ],
+      [
+        "te",
+        "mp"
+      ],
+      [
+        "a",
+        "ck"
+      ],
+      [
+        "1",
+        "2"
+      ],
+      [
+        "_",
+        "string"
+      ],
+      [
+        "col",
+        "um"
+      ],
+      [
+        "it",
+        "s"
+      ],
+      [
+        "colum",
+        "n"
+      ],
+      [
+        "u",
+        "re"
+      ],
+      [
+        "fi",
+        "b"
+      ],
+      [
+        "e",
+        "mail"
+      ],
+      [
+        "l",
+        "y"
+      ],
+      [
+        "ar",
+        "t"
+      ],
+      [
+        "j",
+        "s"
+      ],
+      [
+        "st",
+        "ate"
+      ],
+      [
+        "f",
+        "al"
+      ],
+      [
+        "take",
+        "s"
+      ],
+      [
+        "st",
+        "at"
+      ],
+      [
+        "con",
+        "so"
+      ],
+      [
+        "fal",
+        "se"
+      ],
+      [
+        "conso",
+        "le"
+      ],
+      [
+        "t",
+        "al"
+      ],
+      [
+        "return",
+        "s"
+      ],
+      [
+        "me",
+        "th"
+      ],
+      [
+        "sent",
+        "ence"
+      ],
+      [
+        "t",
+        "ra"
+      ],
+      [
+        "pr",
+        "ime"
+      ],
+      [
+        "di",
+        "ct"
+      ],
+      [
+        "re",
+        "d"
+      ],
+      [
+        "p",
+        "age"
+      ],
+      [
+        "an",
+        "g"
+      ],
+      [
+        "u",
+        "g"
+      ],
+      [
+        "ar",
+        "g"
+      ],
+      [
+        "to",
+        "tal"
+      ],
+      [
+        "pro",
+        "d"
+      ],
+      [
+        "whi",
+        "ch"
+      ],
+      [
+        "st",
+        "ud"
+      ],
+      [
+        "max",
+        "_"
+      ],
+      [
+        "stud",
+        "ent"
+      ],
+      [
+        "ste",
+        "m"
+      ],
+      [
+        "e",
+        "ach"
+      ],
+      [
+        "ar",
+        "ch"
+      ],
+      [
+        "sy",
+        "stem"
+      ],
+      [
+        "l",
+        "on"
+      ],
+      [
+        "v",
+        "i"
+      ],
+      [
+        "si",
+        "ze"
+      ],
+      [
+        "n",
+        "ext"
+      ],
+      [
+        "a",
+        "m"
+      ],
+      [
+        "b",
+        "in"
+      ],
+      [
+        "di",
+        "ction"
+      ],
+      [
+        "th",
+        "er"
+      ],
+      [
+        "ex",
+        "ample"
+      ],
+      [
+        "meth",
+        "od"
+      ],
+      [
+        "de",
+        "s"
+      ],
+      [
+        "se",
+        "arch"
+      ],
+      [
+        "c",
+        "ase"
+      ],
+      [
+        "st",
+        "o"
+      ],
+      [
+        "f",
+        "t"
+      ],
+      [
+        "yo",
+        "u"
+      ],
+      [
+        "b",
+        "ut"
+      ],
+      [
+        "ver",
+        "t"
+      ],
+      [
+        "st",
+        "art"
+      ],
+      [
+        "f",
+        "re"
+      ],
+      [
+        "ex",
+        "p"
+      ],
+      [
+        "g",
+        "ht"
+      ],
+      [
+        "la",
+        "st"
+      ],
+      [
+        "js",
+        "on"
+      ],
+      [
+        "vo",
+        "id"
+      ],
+      [
+        "i",
+        "al"
+      ],
+      [
+        "un",
+        "d"
+      ],
+      [
+        "p",
+        "re"
+      ],
+      [
+        "le",
+        "ft"
+      ],
+      [
+        "curren",
+        "t"
+      ],
+      [
+        "e",
+        "v"
+      ],
+      [
+        "tw",
+        "e"
+      ],
+      [
+        "prod",
+        "uct"
+      ],
+      [
+        "um",
+        "ent"
+      ],
+      [
+        "(",
+        ");"
+      ],
+      [
+        "2",
+        "5"
+      ],
+      [
+        "b",
+        "le"
+      ],
+      [
+        "sort",
+        "ed"
+      ],
+      [
+        "p",
+        "ass"
+      ],
+      [
+        "]",
+        "["
+      ],
+      [
+        "in",
+        "it"
+      ],
+      [
+        "re",
+        "mo"
+      ],
+      [
+        "con",
+        "d"
+      ],
+      [
+        "te",
+        "st"
+      ],
+      [
+        "con",
+        "vert"
+      ],
+      [
+        "\"",
+        ");"
+      ],
+      [
+        "l",
+        "in"
+      ],
+      [
+        "value",
+        "s"
+      ],
+      [
+        "stat",
+        "ic"
+      ],
+      [
+        "ho",
+        "w"
+      ],
+      [
+        "ro",
+        "ot"
+      ],
+      [
+        "con",
+        "struct"
+      ],
+      [
+        "pl",
+        "ay"
+      ],
+      [
+        "fib",
+        "on"
+      ],
+      [
+        "fibon",
+        "ac"
+      ],
+      [
+        "be",
+        "twe"
+      ],
+      [
+        "betwe",
+        "en"
+      ],
+      [
+        "in",
+        "cl"
+      ],
+      [
+        "[",
+        "'"
+      ],
+      [
+        "use",
+        "d"
+      ],
+      [
+        "d",
+        "is"
+      ],
+      [
+        "ri",
+        "ght"
+      ],
+      [
+        "con",
+        "st"
+      ],
+      [
+        "mat",
+        "ri"
+      ],
+      [
+        "col",
+        "or"
+      ],
+      [
+        "charact",
+        "ers"
+      ],
+      [
+        "[",
+        "\""
+      ],
+      [
+        "fibonac",
+        "ci"
+      ],
+      [
+        "_",
+        "name"
+      ],
+      [
+        "\"",
+        ";"
+      ],
+      [
+        "we",
+        "b"
+      ],
+      [
+        "--",
+        "--"
+      ],
+      [
+        "an",
+        "ce"
+      ],
+      [
+        "var",
+        "i"
+      ],
+      [
+        "th",
+        "an"
+      ],
+      [
+        "po",
+        "s"
+      ],
+      [
+        "l",
+        "ab"
+      ],
+      [
+        "pl",
+        "ace"
+      ],
+      [
+        "it",
+        "ion"
+      ],
+      [
+        "g",
+        "n"
+      ],
+      [
+        "lon",
+        "gest"
+      ],
+      [
+        "m",
+        "it"
+      ],
+      [
+        "<",
+        "<"
+      ],
+      [
+        "diction",
+        "ary"
+      ],
+      [
+        "_",
+        "id"
+      ],
+      [
+        "l",
+        "ine"
+      ],
+      [
+        "h",
+        "1"
+      ],
+      [
+        "item",
+        "s"
+      ],
+      [
+        "\"",
+        "."
+      ],
+      [
+        "g",
+        "re"
+      ],
+      [
+        "matri",
+        "x"
+      ],
+      [
+        "in",
+        "to"
+      ],
+      [
+        "im",
+        "um"
+      ],
+      [
+        "integ",
+        "ers"
+      ],
+      [
+        "d",
+        "ay"
+      ],
+      [
+        "s",
+        "p"
+      ],
+      [
+        "integ",
+        "er"
+      ],
+      [
+        "<",
+        "="
+      ],
+      [
+        "incl",
+        "u"
+      ],
+      [
+        "add",
+        "ress"
+      ],
+      [
+        "ul",
+        "d"
+      ],
+      [
+        "charact",
+        "er"
+      ],
+      [
+        "vari",
+        "able"
+      ],
+      [
+        "lab",
+        "el"
+      ],
+      [
+        "s",
+        "cript"
+      ],
+      [
+        "ul",
+        "l"
+      ],
+      [
+        "l",
+        "st"
+      ],
+      [
+        "m",
+        "ult"
+      ],
+      [
+        "1",
+        "1"
+      ],
+      [
+        "employe",
+        "es"
+      ],
+      [
+        "s",
+        "al"
+      ],
+      [
+        "p",
+        "a"
+      ],
+      [
+        "h",
+        "as"
+      ],
+      [
+        "si",
+        "gn"
+      ],
+      [
+        "pr",
+        "ice"
+      ],
+      [
+        "pass",
+        "word"
+      ],
+      [
+        "print",
+        "s"
+      ],
+      [
+        "bo",
+        "o"
+      ],
+      [
+        "ev",
+        "en"
+      ],
+      [
+        "s",
+        "pl"
+      ],
+      [
+        "fe",
+        "ren"
+      ],
+      [
+        "1",
+        "5"
+      ],
+      [
+        "g",
+        "ro"
+      ],
+      [
+        "qu",
+        "i"
+      ],
+      [
+        "spl",
+        "it"
+      ],
+      [
+        "remo",
+        "ve"
+      ],
+      [
+        "}",
+        ","
+      ],
+      [
+        "il",
+        "l"
+      ],
+      [
+        "k",
+        "s"
+      ],
+      [
+        "\"",
+        "]"
+      ],
+      [
+        "i",
+        "es"
+      ],
+      [
+        "ress",
+        "ion"
+      ],
+      [
+        "sal",
+        "ary"
+      ],
+      [
+        "10",
+        "0"
+      ],
+      [
+        "val",
+        "id"
+      ],
+      [
+        "}",
+        ";"
+      ],
+      [
+        "re",
+        "ad"
+      ],
+      [
+        "inclu",
+        "de"
+      ],
+      [
+        ")",
+        "):"
+      ],
+      [
+        "t",
+        "on"
+      ],
+      [
+        "dis",
+        "play"
+      ],
+      [
+        "do",
+        "ub"
+      ],
+      [
+        "ye",
+        "ar"
+      ],
+      [
+        "ma",
+        "ke"
+      ],
+      [
+        "s",
+        "h"
+      ],
+      [
+        "'",
+        "'"
+      ],
+      [
+        "ce",
+        "ss"
+      ],
+      [
+        "=",
+        ">"
+      ],
+      [
+        "an",
+        "y"
+      ],
+      [
+        "con",
+        "t"
+      ],
+      [
+        "wh",
+        "at"
+      ],
+      [
+        "sto",
+        "re"
+      ],
+      [
+        "but",
+        "ton"
+      ],
+      [
+        "se",
+        "qu"
+      ],
+      [
+        "ce",
+        "s"
+      ],
+      [
+        "n",
+        "ull"
+      ],
+      [
+        "l",
+        "n"
+      ],
+      [
+        "doub",
+        "le"
+      ],
+      [
+        ")",
+        ","
+      ],
+      [
+        "l",
+        "ar"
+      ],
+      [
+        "an",
+        "a"
+      ],
+      [
+        "t",
+        "ers"
+      ],
+      [
+        "b",
+        "r"
+      ],
+      [
+        "print",
+        "ln"
+      ],
+      [
+        "custom",
+        "er"
+      ],
+      [
+        "s",
+        "pe"
+      ],
+      [
+        "ch",
+        "o"
+      ],
+      [
+        "er",
+        "r"
+      ],
+      [
+        "p",
+        "s"
+      ],
+      [
+        "de",
+        "sign"
+      ],
+      [
+        "list",
+        "_"
+      ],
+      [
+        "re",
+        "ct"
+      ],
+      [
+        "ig",
+        "ht"
+      ],
+      [
+        "dif",
+        "feren"
+      ],
+      [
+        "3",
+        "0"
+      ],
+      [
+        "an",
+        "s"
+      ],
+      [
+        "ur",
+        "l"
+      ],
+      [
+        "b",
+        "ase"
+      ],
+      [
+        "se",
+        "cond"
+      ],
+      [
+        "'",
+        "]"
+      ],
+      [
+        "m",
+        "al"
+      ],
+      [
+        "custom",
+        "ers"
+      ],
+      [
+        "le",
+        "s"
+      ],
+      [
+        "state",
+        "ment"
+      ],
+      [
+        "s",
+        "u"
+      ],
+      [
+        "h",
+        "av"
+      ],
+      [
+        "!",
+        "="
+      ],
+      [
+        "ht",
+        "t"
+      ],
+      [
+        "po",
+        "int"
+      ],
+      [
+        "ut",
+        "e"
+      ],
+      [
+        "t",
+        "ree"
+      ],
+      [
+        "fi",
+        "l"
+      ],
+      [
+        "imp",
+        "lement"
+      ],
+      [
+        "w",
+        "ill"
+      ],
+      [
+        "num",
+        "2"
+      ],
+      [
+        "i",
+        "z"
+      ],
+      [
+        "str",
+        "1"
+      ],
+      [
+        "p",
+        "x"
+      ],
+      [
+        "n",
+        "one"
+      ],
+      [
+        "let",
+        "ter"
+      ],
+      [
+        "m",
+        "id"
+      ],
+      [
+        "com",
+        "mon"
+      ],
+      [
+        "en",
+        "c"
+      ],
+      [
+        "num",
+        "1"
+      ],
+      [
+        "jo",
+        "in"
+      ],
+      [
+        "en",
+        "s"
+      ],
+      [
+        "a",
+        "u"
+      ],
+      [
+        "if",
+        "y"
+      ],
+      [
+        "bin",
+        "ary"
+      ],
+      [
+        "t",
+        "ri"
+      ],
+      [
+        "ation",
+        "s"
+      ],
+      [
+        "o",
+        "ver"
+      ],
+      [
+        "are",
+        "a"
+      ],
+      [
+        "form",
+        "at"
+      ],
+      [
+        "'",
+        ";"
+      ],
+      [
+        "w",
+        "el"
+      ],
+      [
+        "my",
+        "_list"
+      ],
+      [
+        "sub",
+        "string"
+      ],
+      [
+        "exp",
+        "ression"
+      ],
+      [
+        "e",
+        "t"
+      ],
+      [
+        "max",
+        "imum"
+      ],
+      [
+        "c",
+        "or"
+      ],
+      [
+        "tra",
+        "in"
+      ],
+      [
+        "i",
+        "que"
+      ],
+      [
+        "o",
+        "ther"
+      ],
+      [
+        "at",
+        "or"
+      ],
+      [
+        "i",
+        "ze"
+      ],
+      [
+        ":",
+        ":"
+      ],
+      [
+        "5",
+        "0"
+      ],
+      [
+        "sequ",
+        "ence"
+      ],
+      [
+        "-",
+        ">"
+      ],
+      [
+        "st",
+        "d"
+      ],
+      [
+        "str",
+        "2"
+      ],
+      [
+        "do",
+        "c"
+      ],
+      [
+        "fre",
+        "qu"
+      ],
+      [
+        "st",
+        "y"
+      ],
+      [
+        "que",
+        "st"
+      ],
+      [
+        "ke",
+        "d"
+      ],
+      [
+        "c",
+        "at"
+      ],
+      [
+        "el",
+        "d"
+      ],
+      [
+        "di",
+        "g"
+      ],
+      [
+        "er",
+        "age"
+      ],
+      [
+        "av",
+        "erage"
+      ],
+      [
+        "e",
+        "qu"
+      ],
+      [
+        "ent",
+        "er"
+      ],
+      [
+        "us",
+        "ers"
+      ],
+      [
+        "lar",
+        "gest"
+      ],
+      [
+        "re",
+        "place"
+      ],
+      [
+        "app",
+        "le"
+      ],
+      [
+        "contain",
+        "s"
+      ],
+      [
+        "i",
+        "st"
+      ],
+      [
+        "t",
+        "ar"
+      ],
+      [
+        "in",
+        "ser"
+      ],
+      [
+        "ma",
+        "th"
+      ],
+      [
+        "inser",
+        "t"
+      ],
+      [
+        "p",
+        "res"
+      ],
+      [
+        "p",
+        "on"
+      ],
+      [
+        "st",
+        "ack"
+      ],
+      [
+        "(",
+        "):"
+      ],
+      [
+        "get",
+        "_"
+      ],
+      [
+        "doc",
+        "ument"
+      ],
+      [
+        "fi",
+        "eld"
+      ],
+      [
+        "_",
+        "dict"
+      ],
+      [
+        "h",
+        "ig"
+      ],
+      [
+        "s",
+        "w"
+      ],
+      [
+        "employe",
+        "e"
+      ],
+      [
+        "gre",
+        "at"
+      ],
+      [
+        "b",
+        "ack"
+      ],
+      [
+        "struct",
+        "ure"
+      ],
+      [
+        "sty",
+        "le"
+      ],
+      [
+        "is",
+        "_"
+      ],
+      [
+        "(",
+        "$"
+      ],
+      [
+        "pt",
+        "ion"
+      ],
+      [
+        "res",
+        "pon"
+      ],
+      [
+        "s",
+        "n"
+      ],
+      [
+        "pe",
+        "t"
+      ],
+      [
+        "un",
+        "ique"
+      ],
+      [
+        "list",
+        "1"
+      ],
+      [
+        "c",
+        "ity"
+      ],
+      [
+        "r",
+        "y"
+      ],
+      [
+        "end",
+        "ing"
+      ],
+      [
+        "c",
+        "ss"
+      ],
+      [
+        "le",
+        "ar"
+      ],
+      [
+        "f",
+        "r"
+      ],
+      [
+        "hav",
+        "e"
+      ],
+      [
+        "th",
+        "ree"
+      ],
+      [
+        "f",
+        "lo"
+      ],
+      [
+        "dat",
+        "ab"
+      ],
+      [
+        "low",
+        "er"
+      ],
+      [
+        "pres",
+        "ent"
+      ],
+      [
+        "s",
+        "co"
+      ],
+      [
+        "f",
+        "act"
+      ],
+      [
+        "w",
+        "w"
+      ],
+      [
+        "sub",
+        "mit"
+      ],
+      [
+        ">",
+        "<"
+      ],
+      [
+        "tar",
+        "get"
+      ],
+      [
+        "sn",
+        "ip"
+      ],
+      [
+        "datab",
+        "ase"
+      ],
+      [
+        "o",
+        "per"
+      ],
+      [
+        ")",
+        "{"
+      ],
+      [
+        "snip",
+        "pet"
+      ],
+      [
+        "le",
+        "d"
+      ],
+      [
+        "cont",
+        "ent"
+      ],
+      [
+        "or",
+        "s"
+      ],
+      [
+        "ter",
+        "n"
+      ],
+      [
+        ")",
+        "."
+      ],
+      [
+        "re",
+        "g"
+      ],
+      [
+        "ul",
+        "ar"
+      ],
+      [
+        "me",
+        "ss"
+      ],
+      [
+        "*",
+        "*"
+      ],
+      [
+        "[",
+        "["
+      ],
+      [
+        "all",
+        "y"
+      ],
+      [
+        "re",
+        "quest"
+      ],
+      [
+        "an",
+        "t"
+      ],
+      [
+        "il",
+        "d"
+      ],
+      [
+        "__",
+        "init"
+      ],
+      [
+        "program",
+        "m"
+      ],
+      [
+        "column",
+        "s"
+      ],
+      [
+        "mess",
+        "age"
+      ],
+      [
+        "__init",
+        "__"
+      ],
+      [
+        "re",
+        "a"
+      ],
+      [
+        "lear",
+        "n"
+      ],
+      [
+        "w",
+        "id"
+      ],
+      [
+        "the",
+        "ir"
+      ],
+      [
+        "ed",
+        "it"
+      ],
+      [
+        "great",
+        "er"
+      ],
+      [
+        "e",
+        "li"
+      ],
+      [
+        "b",
+        "u"
+      ],
+      [
+        "p",
+        "ers"
+      ],
+      [
+        "mo",
+        "st"
+      ],
+      [
+        "at",
+        "ing"
+      ],
+      [
+        "up",
+        "per"
+      ],
+      [
+        "ve",
+        "lo"
+      ],
+      [
+        "let",
+        "e"
+      ],
+      [
+        "re",
+        "c"
+      ],
+      [
+        "o",
+        "c"
+      ],
+      [
+        "od",
+        "d"
+      ],
+      [
+        "de",
+        "velo"
+      ],
+      [
+        ".",
+        "."
+      ],
+      [
+        "l",
+        "ang"
+      ],
+      [
+        "wid",
+        "th"
+      ],
+      [
+        "__",
+        "name"
+      ],
+      [
+        "al",
+        "ph"
+      ],
+      [
+        "par",
+        "t"
+      ],
+      [
+        "lin",
+        "ked"
+      ],
+      [
+        "eli",
+        "f"
+      ],
+      [
+        "__name",
+        "__"
+      ],
+      [
+        "co",
+        "ut"
+      ],
+      [
+        "ma",
+        "p"
+      ],
+      [
+        "name",
+        "s"
+      ],
+      [
+        "qui",
+        "ck"
+      ],
+      [
+        "st",
+        "ance"
+      ],
+      [
+        "ate",
+        "s"
+      ],
+      [
+        "mult",
+        "ip"
+      ],
+      [
+        "div",
+        "is"
+      ],
+      [
+        "s",
+        "qu"
+      ],
+      [
+        "p",
+        "at"
+      ],
+      [
+        "po",
+        "p"
+      ],
+      [
+        "ug",
+        "h"
+      ],
+      [
+        "b",
+        "rea"
+      ],
+      [
+        "th",
+        "en"
+      ],
+      [
+        "ph",
+        "p"
+      ],
+      [
+        "!",
+        "\""
+      ],
+      [
+        "_",
+        "numbers"
+      ],
+      [
+        "find",
+        "_"
+      ],
+      [
+        "ch",
+        "ange"
+      ],
+      [
+        "par",
+        "ame"
+      ],
+      [
+        "up",
+        "lic"
+      ],
+      [
+        "brea",
+        "k"
+      ],
+      [
+        "arg",
+        "s"
+      ],
+      [
+        "b",
+        "as"
+      ],
+      [
+        "'",
+        ");"
+      ],
+      [
+        "p",
+        "al"
+      ],
+      [
+        "__",
+        "main"
+      ],
+      [
+        "__main",
+        "__"
+      ],
+      [
+        "th",
+        "ro"
+      ],
+      [
+        "sp",
+        "ace"
+      ],
+      [
+        "]",
+        "]"
+      ],
+      [
+        "or",
+        "y"
+      ],
+      [
+        "(",
+        "["
+      ],
+      [
+        "arg",
+        "ument"
+      ],
+      [
+        "on",
+        "t"
+      ],
+      [
+        "programm",
+        "ing"
+      ],
+      [
+        "row",
+        "s"
+      ],
+      [
+        "thro",
+        "ugh"
+      ],
+      [
+        "e",
+        "cho"
+      ],
+      [
+        "'",
+        "."
+      ],
+      [
+        "_",
+        "sum"
+      ],
+      [
+        "pat",
+        "tern"
+      ],
+      [
+        "si",
+        "de"
+      ],
+      [
+        "s",
+        "ho"
+      ],
+      [
+        "mat",
+        "ch"
+      ],
+      [
+        "f",
+        "a"
+      ],
+      [
+        "ab",
+        "c"
+      ],
+      [
+        "mon",
+        "th"
+      ],
+      [
+        "equ",
+        "al"
+      ],
+      [
+        "on",
+        "ent"
+      ],
+      [
+        "par",
+        "se"
+      ],
+      [
+        "i",
+        "o"
+      ],
+      [
+        "a",
+        "in"
+      ],
+      [
+        "{",
+        "'"
+      ],
+      [
+        ":",
+        "//"
+      ],
+      [
+        "b",
+        "an"
+      ],
+      [
+        "fre",
+        "q"
+      ],
+      [
+        "e",
+        "c"
+      ],
+      [
+        "d",
+        "uplic"
+      ],
+      [
+        "x",
+        "_"
+      ],
+      [
+        ">",
+        "="
+      ],
+      [
+        "l",
+        "l"
+      ],
+      [
+        "cur",
+        "r"
+      ],
+      [
+        "pers",
+        "on"
+      ],
+      [
+        "l",
+        "ay"
+      ],
+      [
+        "r",
+        "ad"
+      ],
+      [
+        "u",
+        "age"
+      ],
+      [
+        "lang",
+        "uage"
+      ],
+      [
+        "e",
+        "f"
+      ],
+      [
+        "f",
+        "ont"
+      ],
+      [
+        "to",
+        "p"
+      ],
+      [
+        "wh",
+        "en"
+      ],
+      [
+        "ate",
+        "d"
+      ],
+      [
+        "ve",
+        "ct"
+      ],
+      [
+        "me",
+        "an"
+      ],
+      [
+        "he",
+        "ight"
+      ],
+      [
+        "spe",
+        "c"
+      ],
+      [
+        "n",
+        "er"
+      ],
+      [
+        "le",
+        "x"
+      ],
+      [
+        "contain",
+        "ing"
+      ],
+      [
+        "flo",
+        "at"
+      ],
+      [
+        "ex",
+        "ec"
+      ],
+      [
+        "pro",
+        "vi"
+      ],
+      [
+        "lic",
+        "ation"
+      ],
+      [
+        "ter",
+        "m"
+      ],
+      [
+        "cur",
+        "s"
+      ],
+      [
+        "=",
+        "'"
+      ],
+      [
+        "ro",
+        "me"
+      ],
+      [
+        "ext",
+        "ra"
+      ],
+      [
+        "rec",
+        "ord"
+      ],
+      [
+        "ap",
+        "i"
+      ],
+      [
+        "enc",
+        "y"
+      ],
+      [
+        "s",
+        "ame"
+      ],
+      [
+        "co",
+        "me"
+      ],
+      [
+        "su",
+        "ch"
+      ],
+      [
+        "1",
+        "6"
+      ],
+      [
+        "4",
+        "5"
+      ],
+      [
+        "m",
+        "b"
+      ],
+      [
+        "pal",
+        "ind"
+      ],
+      [
+        "mo",
+        "re"
+      ],
+      [
+        "sho",
+        "uld"
+      ],
+      [
+        "ord",
+        "ers"
+      ],
+      [
+        "_",
+        "array"
+      ],
+      [
+        "int",
+        "er"
+      ],
+      [
+        "list",
+        "2"
+      ],
+      [
+        "]",
+        ":"
+      ],
+      [
+        "up",
+        "date"
+      ],
+      [
+        "init",
+        "ial"
+      ],
+      [
+        "c",
+        "ar"
+      ],
+      [
+        "de",
+        "d"
+      ],
+      [
+        "gro",
+        "up"
+      ],
+      [
+        "s",
+        "m"
+      ],
+      [
+        "develo",
+        "p"
+      ],
+      [
+        "on",
+        "ly"
+      ],
+      [
+        "pr",
+        "iv"
+      ],
+      [
+        "12",
+        "3"
+      ],
+      [
+        "student",
+        "s"
+      ],
+      [
+        "(",
+        "("
+      ],
+      [
+        "po",
+        "st"
+      ],
+      [
+        "}",
+        ");"
+      ],
+      [
+        "{",
+        "\""
+      ],
+      [
+        "wh",
+        "o"
+      ],
+      [
+        "palind",
+        "rome"
+      ],
+      [
+        "priv",
+        "ate"
+      ],
+      [
+        "s",
+        "ing"
+      ],
+      [
+        "de",
+        "lete"
+      ],
+      [
+        "re",
+        "act"
+      ],
+      [
+        "fact",
+        "or"
+      ],
+      [
+        "if",
+        "ic"
+      ],
+      [
+        "pa",
+        "ir"
+      ],
+      [
+        "vi",
+        "e"
+      ],
+      [
+        "gro",
+        "und"
+      ],
+      [
+        "{",
+        "}"
+      ],
+      [
+        "c",
+        "ending"
+      ],
+      [
+        "t",
+        "f"
+      ],
+      [
+        "it",
+        "erate"
+      ],
+      [
+        "mo",
+        "dif"
+      ],
+      [
+        "product",
+        "s"
+      ],
+      [
+        "m",
+        "er"
+      ],
+      [
+        "err",
+        "or"
+      ],
+      [
+        "back",
+        "ground"
+      ],
+      [
+        "c",
+        "a"
+      ],
+      [
+        "ang",
+        "le"
+      ],
+      [
+        "1",
+        "8"
+      ],
+      [
+        "3",
+        "2"
+      ],
+      [
+        "pro",
+        "cess"
+      ],
+      [
+        "gra",
+        "de"
+      ],
+      [
+        "f",
+        "f"
+      ],
+      [
+        "w",
+        "ay"
+      ],
+      [
+        ")",
+        ");"
+      ],
+      [
+        "or",
+        "k"
+      ],
+      [
+        "of",
+        "_"
+      ],
+      [
+        "frequ",
+        "ency"
+      ],
+      [
+        ">",
+        "</"
+      ],
+      [
+        "t",
+        "en"
+      ],
+      [
+        "id",
+        "ent"
+      ],
+      [
+        "_",
+        "str"
+      ],
+      [
+        "au",
+        "th"
+      ],
+      [
+        "sco",
+        "re"
+      ],
+      [
+        "rad",
+        "i"
+      ],
+      [
+        "s",
+        "ug"
+      ],
+      [
+        "vect",
+        "or"
+      ],
+      [
+        "comp",
+        "are"
+      ],
+      [
+        "h",
+        "and"
+      ],
+      [
+        "comp",
+        "onent"
+      ],
+      [
+        "min",
+        "_"
+      ],
+      [
+        "d",
+        "ing"
+      ],
+      [
+        "extra",
+        "ct"
+      ],
+      [
+        "sug",
+        "gest"
+      ],
+      [
+        "1",
+        "9"
+      ],
+      [
+        "_",
+        "arr"
+      ],
+      [
+        "c",
+        "li"
+      ],
+      [
+        "ban",
+        "ana"
+      ],
+      [
+        "w",
+        "o"
+      ],
+      [
+        "to",
+        "_"
+      ],
+      [
+        "string",
+        "1"
+      ],
+      [
+        "ex",
+        "ce"
+      ],
+      [
+        "n",
+        "p"
+      ],
+      [
+        "so",
+        "l"
+      ],
+      [
+        "ph",
+        "one"
+      ],
+      [
+        "m",
+        "ar"
+      ],
+      [
+        "tr",
+        "ans"
+      ],
+      [
+        "fil",
+        "ter"
+      ],
+      [
+        "s",
+        "1"
+      ],
+      [
+        "mer",
+        "ge"
+      ],
+      [
+        "list",
+        "s"
+      ],
+      [
+        "do",
+        "g"
+      ],
+      [
+        "p",
+        "us"
+      ],
+      [
+        "se",
+        "s"
+      ],
+      [
+        ")",
+        "]"
+      ],
+      [
+        "gra",
+        "ph"
+      ],
+      [
+        "ab",
+        "et"
+      ],
+      [
+        "con",
+        "ne"
+      ],
+      [
+        "alph",
+        "abet"
+      ],
+      [
+        "wo",
+        "uld"
+      ],
+      [
+        "array",
+        "s"
+      ],
+      [
+        "++",
+        ";"
+      ],
+      [
+        "cal",
+        "led"
+      ],
+      [
+        "pos",
+        "ition"
+      ],
+      [
+        "do",
+        "e"
+      ],
+      [
+        "2",
+        "1"
+      ],
+      [
+        "in",
+        "cre"
+      ],
+      [
+        "er",
+        "at"
+      ],
+      [
+        "o",
+        "ption"
+      ],
+      [
+        "string",
+        "2"
+      ],
+      [
+        "per",
+        "m"
+      ],
+      [
+        "al",
+        "low"
+      ],
+      [
+        "k",
+        "er"
+      ],
+      [
+        "w",
+        "er"
+      ],
+      [
+        "key",
+        "s"
+      ],
+      [
+        "print",
+        "f"
+      ],
+      [
+        "var",
+        "char"
+      ],
+      [
+        "htt",
+        "ps"
+      ],
+      [
+        "g",
+        "o"
+      ],
+      [
+        "h",
+        "i"
+      ],
+      [
+        "st",
+        "re"
+      ],
+      [
+        "re",
+        "present"
+      ],
+      [
+        "differen",
+        "ce"
+      ],
+      [
+        "stre",
+        "am"
+      ],
+      [
+        "my",
+        "sql"
+      ],
+      [
+        "object",
+        "s"
+      ],
+      [
+        "ic",
+        "al"
+      ],
+      [
+        "respon",
+        "se"
+      ],
+      [
+        "c",
+        "all"
+      ],
+      [
+        "pl",
+        "ain"
+      ],
+      [
+        "cor",
+        "rect"
+      ],
+      [
+        "squ",
+        "are"
+      ],
+      [
+        "s",
+        "ite"
+      ],
+      [
+        "re",
+        "f"
+      ],
+      [
+        "my",
+        "list"
+      ],
+      [
+        "ig",
+        "n"
+      ],
+      [
+        "dig",
+        "its"
+      ],
+      [
+        "fi",
+        "ci"
+      ],
+      [
+        "]",
+        ");"
+      ],
+      [
+        "s",
+        "2"
+      ],
+      [
+        "li",
+        "mit"
+      ],
+      [
+        "fo",
+        "re"
+      ],
+      [
+        "00",
+        "0"
+      ],
+      [
+        "reverse",
+        "d"
+      ],
+      [
+        "c",
+        "ap"
+      ],
+      [
+        "i",
+        "se"
+      ],
+      [
+        "yo",
+        "ur"
+      ],
+      [
+        "1",
+        "4"
+      ],
+      [
+        "_",
+        "number"
+      ],
+      [
+        "d",
+        "b"
+      ],
+      [
+        "has",
+        "h"
+      ],
+      [
+        "o",
+        "l"
+      ],
+      [
+        "r",
+        "un"
+      ],
+      [
+        "g",
+        "end"
+      ],
+      [
+        "vo",
+        "wel"
+      ],
+      [
+        "ef",
+        "fici"
+      ],
+      [
+        "factor",
+        "ial"
+      ],
+      [
+        "/",
+        ">"
+      ],
+      [
+        "cond",
+        "ition"
+      ],
+      [
+        "radi",
+        "us"
+      ],
+      [
+        "per",
+        "form"
+      ],
+      [
+        "com",
+        "m"
+      ],
+      [
+        "pus",
+        "h"
+      ],
+      [
+        "_",
+        "words"
+      ],
+      [
+        "d",
+        "f"
+      ],
+      [
+        "ex",
+        "plain"
+      ],
+      [
+        "hig",
+        "h"
+      ],
+      [
+        "re",
+        "qui"
+      ],
+      [
+        "form",
+        "ation"
+      ],
+      [
+        "comp",
+        "ute"
+      ],
+      [
+        "_",
+        "count"
+      ],
+      [
+        "o",
+        "w"
+      ],
+      [
+        "the",
+        "m"
+      ],
+      [
+        "let",
+        "ters"
+      ],
+      [
+        "gend",
+        "er"
+      ],
+      [
+        "pl",
+        "y"
+      ],
+      [
+        "differen",
+        "t"
+      ],
+      [
+        "htt",
+        "p"
+      ],
+      [
+        "user",
+        "name"
+      ],
+      [
+        "parame",
+        "ters"
+      ],
+      [
+        "ker",
+        "as"
+      ],
+      [
+        "in",
+        "formation"
+      ],
+      [
+        "variable",
+        "s"
+      ],
+      [
+        "f",
+        "l"
+      ],
+      [
+        "b",
+        "l"
+      ],
+      [
+        "v",
+        "ers"
+      ],
+      [
+        "boo",
+        "k"
+      ],
+      [
+        "re",
+        "ge"
+      ],
+      [
+        "le",
+        "an"
+      ],
+      [
+        "record",
+        "s"
+      ],
+      [
+        "effici",
+        "ent"
+      ],
+      [
+        "p",
+        "ur"
+      ],
+      [
+        "ta",
+        "g"
+      ],
+      [
+        "2",
+        "4"
+      ],
+      [
+        "it",
+        "er"
+      ],
+      [
+        "pro",
+        "per"
+      ],
+      [
+        "mo",
+        "unt"
+      ],
+      [
+        "emp",
+        "ty"
+      ],
+      [
+        "ree",
+        "t"
+      ],
+      [
+        "rege",
+        "x"
+      ],
+      [
+        "i",
+        "ble"
+      ],
+      [
+        "ta",
+        "x"
+      ],
+      [
+        "web",
+        "site"
+      ],
+      [
+        "ident",
+        "ify"
+      ],
+      [
+        "at",
+        "ive"
+      ],
+      [
+        "ar",
+        "d"
+      ],
+      [
+        "ret",
+        "ri"
+      ],
+      [
+        "if",
+        "i"
+      ],
+      [
+        "e",
+        "le"
+      ],
+      [
+        "re",
+        "curs"
+      ],
+      [
+        "d",
+        "en"
+      ],
+      [
+        "pos",
+        "it"
+      ],
+      [
+        "i",
+        "le"
+      ],
+      [
+        "longest",
+        "_"
+      ],
+      [
+        "oc",
+        "curren"
+      ],
+      [
+        "2",
+        "d"
+      ],
+      [
+        "bas",
+        "h"
+      ],
+      [
+        "modif",
+        "y"
+      ],
+      [
+        "a",
+        "mount"
+      ],
+      [
+        "lo",
+        "c"
+      ],
+      [
+        "s",
+        "a"
+      ],
+      [
+        "c",
+        "s"
+      ],
+      [
+        "y",
+        "_"
+      ],
+      [
+        "se",
+        "d"
+      ],
+      [
+        "reg",
+        "ular"
+      ],
+      [
+        "data",
+        "set"
+      ],
+      [
+        "me",
+        "di"
+      ],
+      [
+        "mult",
+        "i"
+      ],
+      [
+        "sum",
+        "_"
+      ],
+      [
+        "line",
+        "ar"
+      ],
+      [
+        "sw",
+        "ap"
+      ],
+      [
+        "1",
+        "3"
+      ],
+      [
+        "duplic",
+        "ates"
+      ],
+      [
+        "\\",
+        "."
+      ],
+      [
+        "in",
+        "al"
+      ],
+      [
+        "----",
+        "----"
+      ],
+      [
+        "oper",
+        "ator"
+      ],
+      [
+        "vowel",
+        "s"
+      ],
+      [
+        "]",
+        "."
+      ],
+      [
+        "s",
+        "ample"
+      ],
+      [
+        "base",
+        "d"
+      ],
+      [
+        "learn",
+        "ing"
+      ],
+      [
+        "x",
+        "x"
+      ],
+      [
+        "dig",
+        "it"
+      ],
+      [
+        "4",
+        "0"
+      ],
+      [
+        "sy",
+        "n"
+      ],
+      [
+        "li",
+        "ke"
+      ],
+      [
+        "pro",
+        "ble"
+      ],
+      [
+        "pre",
+        "v"
+      ],
+      [
+        "proble",
+        "m"
+      ],
+      [
+        "r",
+        "c"
+      ],
+      [
+        "def",
+        "ine"
+      ],
+      [
+        "()",
+        ")"
+      ],
+      [
+        "wel",
+        "come"
+      ],
+      [
+        "]",
+        "+"
+      ],
+      [
+        "w",
+        "he"
+      ],
+      [
+        "fo",
+        "und"
+      ],
+      [
+        "io",
+        "stream"
+      ],
+      [
+        "─",
+        "─"
+      ],
+      [
+        "arr",
+        "1"
+      ],
+      [
+        "sort",
+        "ing"
+      ],
+      [
+        "col",
+        "le"
+      ],
+      [
+        "temp",
+        "erat"
+      ],
+      [
+        "bu",
+        "ild"
+      ],
+      [
+        "vie",
+        "w"
+      ],
+      [
+        "lo",
+        "ck"
+      ],
+      [
+        "ser",
+        "ver"
+      ],
+      [
+        "last",
+        "name"
+      ],
+      [
+        "ens",
+        "ion"
+      ],
+      [
+        "[",
+        "-"
+      ],
+      [
+        "ne",
+        "ed"
+      ],
+      [
+        "perm",
+        "ut"
+      ],
+      [
+        "comm",
+        "and"
+      ],
+      [
+        "de",
+        "ci"
+      ],
+      [
+        "comp",
+        "ut"
+      ],
+      [
+        "par",
+        "a"
+      ],
+      [
+        "fr",
+        "ame"
+      ],
+      [
+        "al",
+        "so"
+      ],
+      [
+        "comp",
+        "lex"
+      ],
+      [
+        "first",
+        "name"
+      ],
+      [
+        "method",
+        "s"
+      ],
+      [
+        "upper",
+        "case"
+      ],
+      [
+        "p",
+        "i"
+      ],
+      [
+        "re",
+        "l"
+      ],
+      [
+        "lo",
+        "ad"
+      ],
+      [
+        "para",
+        "graph"
+      ],
+      [
+        "act",
+        "iv"
+      ],
+      [
+        "whe",
+        "ther"
+      ],
+      [
+        "2",
+        "3"
+      ],
+      [
+        "e",
+        "ve"
+      ],
+      [
+        "in",
+        "stance"
+      ],
+      [
+        "as",
+        "k"
+      ],
+      [
+        "app",
+        "lication"
+      ],
+      [
+        "deci",
+        "mal"
+      ],
+      [
+        "v",
+        "is"
+      ],
+      [
+        "le",
+        "st"
+      ],
+      [
+        "as",
+        "cending"
+      ],
+      [
+        "com",
+        "bin"
+      ],
+      [
+        "h",
+        "ref"
+      ],
+      [
+        "s",
+        "mal"
+      ],
+      [
+        "x",
+        "ml"
+      ],
+      [
+        "new",
+        "_"
+      ],
+      [
+        "boo",
+        "lean"
+      ],
+      [
+        "smal",
+        "lest"
+      ],
+      [
+        "b",
+        "row"
+      ],
+      [
+        "with",
+        "out"
+      ],
+      [
+        "pa",
+        "th"
+      ],
+      [
+        "auth",
+        "or"
+      ],
+      [
+        "he",
+        "st"
+      ],
+      [
+        "date",
+        "time"
+      ],
+      [
+        "hig",
+        "hest"
+      ],
+      [
+        "h",
+        "2"
+      ],
+      [
+        "divis",
+        "ible"
+      ],
+      [
+        "b",
+        "ug"
+      ],
+      [
+        "remove",
+        "_"
+      ],
+      [
+        "<",
+        "!"
+      ],
+      [
+        "_",
+        "index"
+      ],
+      [
+        "z",
+        "a"
+      ],
+      [
+        "de",
+        "part"
+      ],
+      [
+        "ch",
+        "ild"
+      ],
+      [
+        "initial",
+        "ize"
+      ],
+      [
+        "de",
+        "p"
+      ],
+      [
+        "depart",
+        "ment"
+      ],
+      [
+        "a",
+        "ction"
+      ],
+      [
+        "c",
+        "lo"
+      ],
+      [
+        "the",
+        "y"
+      ],
+      [
+        "min",
+        "imum"
+      ],
+      [
+        "request",
+        "s"
+      ],
+      [
+        "arr",
+        "2"
+      ],
+      [
+        "tr",
+        "y"
+      ],
+      [
+        "o",
+        "us"
+      ],
+      [
+        "posit",
+        "ive"
+      ],
+      [
+        "a",
+        "f"
+      ],
+      [
+        "it",
+        "al"
+      ],
+      [
+        "\",",
+        "\""
+      ],
+      [
+        "count",
+        "ry"
+      ],
+      [
+        "que",
+        "ue"
+      ],
+      [
+        "construct",
+        "or"
+      ],
+      [
+        "name",
+        "d"
+      ],
+      [
+        "ana",
+        "gram"
+      ],
+      [
+        "iz",
+        "ed"
+      ],
+      [
+        "&",
+        "&"
+      ],
+      [
+        "t",
+        "up"
+      ],
+      [
+        "or",
+        "ange"
+      ],
+      [
+        "==",
+        "="
+      ],
+      [
+        "p",
+        "ort"
+      ],
+      [
+        "print",
+        "_"
+      ],
+      [
+        "cli",
+        "ck"
+      ],
+      [
+        "b",
+        "ub"
+      ],
+      [
+        "me",
+        "m"
+      ],
+      [
+        "ut",
+        "ion"
+      ],
+      [
+        "av",
+        "g"
+      ],
+      [
+        "des",
+        "c"
+      ],
+      [
+        "ww",
+        "w"
+      ],
+      [
+        "en",
+        "um"
+      ],
+      [
+        "ex",
+        "ist"
+      ],
+      [
+        "ho",
+        "ld"
+      ],
+      [
+        "bub",
+        "ble"
+      ],
+      [
+        "mem",
+        "ory"
+      ],
+      [
+        "ur",
+        "al"
+      ],
+      [
+        "lin",
+        "k"
+      ],
+      [
+        "lower",
+        "case"
+      ],
+      [
+        "spec",
+        "ific"
+      ],
+      [
+        "ma",
+        "ch"
+      ],
+      [
+        "bo",
+        "x"
+      ],
+      [
+        "time",
+        "s"
+      ],
+      [
+        "retri",
+        "eve"
+      ],
+      [
+        "_",
+        "data"
+      ],
+      [
+        "`",
+        "`"
+      ],
+      [
+        "de",
+        "term"
+      ],
+      [
+        "fi",
+        "le"
+      ],
+      [
+        "ap",
+        "pro"
+      ],
+      [
+        "determ",
+        "ine"
+      ],
+      [
+        "1",
+        "7"
+      ],
+      [
+        "d",
+        "p"
+      ],
+      [
+        "ce",
+        "l"
+      ],
+      [
+        "di",
+        "st"
+      ],
+      [
+        "ta",
+        "il"
+      ],
+      [
+        "po",
+        "se"
+      ],
+      [
+        "tri",
+        "angle"
+      ],
+      [
+        "g",
+        "in"
+      ],
+      [
+        "g",
+        "er"
+      ],
+      [
+        "y",
+        "y"
+      ],
+      [
+        "00",
+        "00"
+      ],
+      [
+        "multi",
+        "ply"
+      ],
+      [
+        "8",
+        "0"
+      ],
+      [
+        "d",
+        "r"
+      ],
+      [
+        "p",
+        "iv"
+      ],
+      [
+        "piv",
+        "ot"
+      ],
+      [
+        "s",
+        "up"
+      ],
+      [
+        "in",
+        "ner"
+      ],
+      [
+        "di",
+        "stance"
+      ],
+      [
+        "bo",
+        "th"
+      ],
+      [
+        "b",
+        "al"
+      ],
+      [
+        "head",
+        "ing"
+      ],
+      [
+        "mach",
+        "ine"
+      ],
+      [
+        "u",
+        "res"
+      ],
+      [
+        "ab",
+        "out"
+      ],
+      [
+        "count",
+        "er"
+      ],
+      [
+        "_",
+        "num"
+      ],
+      [
+        "c",
+        "d"
+      ],
+      [
+        "c",
+        "ate"
+      ],
+      [
+        "d",
+        "er"
+      ],
+      [
+        "generate",
+        "_"
+      ],
+      [
+        "dif",
+        "f"
+      ],
+      [
+        "customer",
+        "_id"
+      ],
+      [
+        "bl",
+        "ue"
+      ],
+      [
+        "no",
+        "w"
+      ],
+      [
+        "medi",
+        "an"
+      ],
+      [
+        "b",
+        "lock"
+      ],
+      [
+        "temperat",
+        "ure"
+      ],
+      [
+        "k",
+        "ing"
+      ],
+      [
+        "function",
+        "s"
+      ],
+      [
+        "ic",
+        "ally"
+      ],
+      [
+        "(",
+        "*"
+      ],
+      [
+        "d",
+        "a"
+      ],
+      [
+        "e",
+        "val"
+      ],
+      [
+        "le",
+        "v"
+      ],
+      [
+        "lay",
+        "ers"
+      ],
+      [
+        "b",
+        "ar"
+      ],
+      [
+        "y",
+        "pe"
+      ],
+      [
+        "|",
+        "|"
+      ],
+      [
+        "li",
+        "br"
+      ],
+      [
+        "ne",
+        "g"
+      ],
+      [
+        "ci",
+        "rc"
+      ],
+      [
+        "$",
+        "{"
+      ],
+      [
+        "n",
+        "2"
+      ],
+      [
+        "iv",
+        "er"
+      ],
+      [
+        "te",
+        "ct"
+      ],
+      [
+        "day",
+        "s"
+      ],
+      [
+        "a",
+        "x"
+      ],
+      [
+        "j",
+        "an"
+      ],
+      [
+        "y",
+        "ork"
+      ],
+      [
+        "fe",
+        "at"
+      ],
+      [
+        "pre",
+        "dict"
+      ],
+      [
+        "''",
+        "'"
+      ],
+      [
+        "syn",
+        "tax"
+      ],
+      [
+        "m",
+        "an"
+      ],
+      [
+        "z",
+        "er"
+      ],
+      [
+        "u",
+        "ce"
+      ],
+      [
+        "ite",
+        "d"
+      ],
+      [
+        "so",
+        "up"
+      ],
+      [
+        "n",
+        "1"
+      ],
+      [
+        "re",
+        "pe"
+      ],
+      [
+        "char",
+        "at"
+      ],
+      [
+        "field",
+        "s"
+      ],
+      [
+        "do",
+        "es"
+      ],
+      [
+        "at",
+        "tri"
+      ],
+      [
+        "he",
+        "ap"
+      ],
+      [
+        "mo",
+        "d"
+      ],
+      [
+        "do",
+        "ct"
+      ],
+      [
+        "25",
+        "5"
+      ],
+      [
+        "pair",
+        "s"
+      ],
+      [
+        "cel",
+        "si"
+      ],
+      [
+        "pr",
+        "im"
+      ],
+      [
+        "af",
+        "ter"
+      ],
+      [
+        "dr",
+        "iver"
+      ],
+      [
+        "o",
+        "pt"
+      ],
+      [
+        "s",
+        "k"
+      ],
+      [
+        "re",
+        "st"
+      ],
+      [
+        "char",
+        "s"
+      ],
+      [
+        "cap",
+        "ital"
+      ],
+      [
+        "!",
+        "</"
+      ],
+      [
+        "\"",
+        "))"
+      ],
+      [
+        "2",
+        "2"
+      ],
+      [
+        "lo",
+        "t"
+      ],
+      [
+        "ke",
+        "t"
+      ],
+      [
+        "si",
+        "mple"
+      ],
+      [
+        "ac",
+        "cess"
+      ],
+      [
+        "or",
+        "ig"
+      ],
+      [
+        "le",
+        "ss"
+      ],
+      [
+        "++)",
+        "{"
+      ],
+      [
+        "des",
+        "cri"
+      ],
+      [
+        "2",
+        "8"
+      ],
+      [
+        "num",
+        "py"
+      ],
+      [
+        "conne",
+        "ct"
+      ],
+      [
+        "colle",
+        "ction"
+      ],
+      [
+        "9",
+        "0"
+      ],
+      [
+        "(\"",
+        "%"
+      ],
+      [
+        "di",
+        "rect"
+      ],
+      [
+        "sing",
+        "le"
+      ],
+      [
+        "attri",
+        "but"
+      ],
+      [
+        ":",
+        "</"
+      ],
+      [
+        "n",
+        "av"
+      ],
+      [
+        "num",
+        "_"
+      ],
+      [
+        "10",
+        "00"
+      ],
+      [
+        "()",
+        ","
+      ],
+      [
+        "cate",
+        "gor"
+      ],
+      [
+        "doct",
+        "ype"
+      ],
+      [
+        "celsi",
+        "us"
+      ],
+      [
+        "si",
+        "ble"
+      ],
+      [
+        "neg",
+        "ative"
+      ],
+      [
+        "di",
+        "m"
+      ],
+      [
+        "_",
+        "sort"
+      ],
+      [
+        "s",
+        "how"
+      ],
+      [
+        "activ",
+        "ation"
+      ],
+      [
+        "'",
+        "))"
+      ],
+      [
+        "a",
+        "st"
+      ],
+      [
+        "fi",
+        "x"
+      ],
+      [
+        "po",
+        "wer"
+      ],
+      [
+        "sm",
+        "ith"
+      ],
+      [
+        "allow",
+        "s"
+      ],
+      [
+        "opt",
+        "im"
+      ],
+      [
+        "_",
+        "to_"
+      ],
+      [
+        "ar",
+        "ies"
+      ],
+      [
+        "6",
+        "0"
+      ],
+      [
+        "p",
+        "d"
+      ],
+      [
+        "v",
+        "es"
+      ],
+      [
+        "il",
+        "ity"
+      ],
+      [
+        "add",
+        "ition"
+      ],
+      [
+        "boo",
+        "ks"
+      ],
+      [
+        "cho",
+        "ice"
+      ],
+      [
+        "exec",
+        "ute"
+      ],
+      [
+        "hand",
+        "le"
+      ],
+      [
+        "f",
+        "it"
+      ],
+      [
+        "n",
+        "ing"
+      ],
+      [
+        "s",
+        "he"
+      ],
+      [
+        "u",
+        "le"
+      ],
+      [
+        "co",
+        "py"
+      ],
+      [
+        "be",
+        "low"
+      ],
+      [
+        "class",
+        "ify"
+      ],
+      [
+        "result",
+        "s"
+      ],
+      [
+        "we",
+        "ight"
+      ],
+      [
+        "den",
+        "se"
+      ],
+      [
+        "descri",
+        "be"
+      ],
+      [
+        "v",
+        "ice"
+      ],
+      [
+        "al",
+        "y"
+      ],
+      [
+        "co",
+        "st"
+      ],
+      [
+        "fo",
+        "x"
+      ],
+      [
+        "comp",
+        "ile"
+      ],
+      [
+        "a",
+        "ult"
+      ],
+      [
+        "f",
+        "low"
+      ],
+      [
+        "p",
+        "le"
+      ],
+      [
+        "z",
+        "0"
+      ],
+      [
+        "de",
+        "tect"
+      ],
+      [
+        "def",
+        "ault"
+      ],
+      [
+        "count",
+        "_"
+      ],
+      [
+        "provi",
+        "ded"
+      ],
+      [
+        "occurren",
+        "ces"
+      ],
+      [
+        "brow",
+        "n"
+      ],
+      [
+        "zer",
+        "o"
+      ],
+      [
+        "]",
+        "{"
+      ],
+      [
+        "h",
+        "ren"
+      ],
+      [
+        "9",
+        "9"
+      ],
+      [
+        "en",
+        "g"
+      ],
+      [
+        "ate",
+        "st"
+      ],
+      [
+        "permut",
+        "ations"
+      ],
+      [
+        "}",
+        ")"
+      ],
+      [
+        "ul",
+        "ation"
+      ],
+      [
+        "he",
+        "it"
+      ],
+      [
+        "_",
+        "date"
+      ],
+      [
+        "be",
+        "gin"
+      ],
+      [
+        "orig",
+        "inal"
+      ],
+      [
+        "ne",
+        "tw"
+      ],
+      [
+        "total",
+        "_"
+      ],
+      [
+        "incre",
+        "ment"
+      ],
+      [
+        "complex",
+        "ity"
+      ],
+      [
+        "hren",
+        "heit"
+      ],
+      [
+        "p",
+        "lot"
+      ],
+      [
+        "the",
+        "re"
+      ],
+      [
+        "ma",
+        "le"
+      ],
+      [
+        "fo",
+        "o"
+      ],
+      [
+        "la",
+        "mb"
+      ],
+      [
+        "fr",
+        "u"
+      ],
+      [
+        "name",
+        "space"
+      ],
+      [
+        "<",
+        "?"
+      ],
+      [
+        "s",
+        "can"
+      ],
+      [
+        "in",
+        "di"
+      ],
+      [
+        "er",
+        "ic"
+      ],
+      [
+        "to",
+        "k"
+      ],
+      [
+        "di",
+        "o"
+      ],
+      [
+        "',",
+        "'"
+      ],
+      [
+        "argument",
+        "s"
+      ],
+      [
+        ".",
+        "\""
+      ],
+      [
+        "j",
+        "ect"
+      ],
+      [
+        "an",
+        "aly"
+      ],
+      [
+        "de",
+        "tail"
+      ],
+      [
+        "se",
+        "c"
+      ],
+      [
+        "co",
+        "ur"
+      ],
+      [
+        "ce",
+        "pt"
+      ],
+      [
+        "()",
+        "."
+      ],
+      [
+        "pl",
+        "t"
+      ],
+      [
+        "tra",
+        "verse"
+      ],
+      [
+        ")",
+        "-"
+      ],
+      [
+        "7",
+        "8"
+      ],
+      [
+        "p",
+        "and"
+      ],
+      [
+        "r",
+        "ate"
+      ],
+      [
+        "de",
+        "bug"
+      ],
+      [
+        "sa",
+        "les"
+      ],
+      [
+        "]",
+        "))"
+      ],
+      [
+        "j",
+        "um"
+      ],
+      [
+        "s",
+        "of"
+      ],
+      [
+        "an",
+        "other"
+      ],
+      [
+        "\":",
+        "\""
+      ],
+      [
+        "frequ",
+        "ent"
+      ],
+      [
+        "(*",
+        ")"
+      ],
+      [
+        "6",
+        "4"
+      ],
+      [
+        "s",
+        "c"
+      ],
+      [
+        "re",
+        "write"
+      ],
+      [
+        "ta",
+        "ct"
+      ],
+      [
+        "add",
+        "ing"
+      ],
+      [
+        "ser",
+        "ies"
+      ],
+      [
+        "check",
+        "s"
+      ],
+      [
+        "point",
+        "s"
+      ],
+      [
+        "enc",
+        "ry"
+      ],
+      [
+        "..",
+        "."
+      ],
+      [
+        "fl",
+        "at"
+      ],
+      [
+        "pand",
+        "as"
+      ],
+      [
+        "n",
+        "or"
+      ],
+      [
+        "node",
+        "s"
+      ],
+      [
+        "fa",
+        "hrenheit"
+      ],
+      [
+        "i",
+        "de"
+      ],
+      [
+        "ass",
+        "ign"
+      ],
+      [
+        "head",
+        "er"
+      ],
+      [
+        "libr",
+        "ary"
+      ],
+      [
+        "circ",
+        "le"
+      ],
+      [
+        "lamb",
+        "da"
+      ],
+      [
+        "se",
+        "en"
+      ],
+      [
+        "se",
+        "par"
+      ],
+      [
+        "pe",
+        "op"
+      ],
+      [
+        "lev",
+        "el"
+      ],
+      [
+        "peop",
+        "le"
+      ],
+      [
+        "re",
+        "v"
+      ],
+      [
+        "com",
+        "ment"
+      ],
+      [
+        "stat",
+        "us"
+      ],
+      [
+        "multip",
+        "le"
+      ],
+      [
+        "loc",
+        "ation"
+      ],
+      [
+        "eval",
+        "u"
+      ],
+      [
+        "[",
+        ":"
+      ],
+      [
+        "_",
+        "length"
+      ],
+      [
+        "a",
+        "res"
+      ],
+      [
+        "in",
+        "ct"
+      ],
+      [
+        "an",
+        "im"
+      ],
+      [
+        "pr",
+        "i"
+      ],
+      [
+        "valid",
+        "ate"
+      ],
+      [
+        "exce",
+        "pt"
+      ],
+      [
+        ".",
+        "</"
+      ],
+      [
+        "5",
+        "5"
+      ],
+      [
+        "c",
+        "er"
+      ],
+      [
+        "new",
+        "_list"
+      ],
+      [
+        "vo",
+        "l"
+      ],
+      [
+        "dist",
+        "inct"
+      ],
+      [
+        "_",
+        "elements"
+      ],
+      [
+        "st",
+        "dio"
+      ],
+      [
+        "unt",
+        "il"
+      ],
+      [
+        "output",
+        "s"
+      ],
+      [
+        "parame",
+        "ter"
+      ],
+      [
+        "fore",
+        "ach"
+      ],
+      [
+        "detail",
+        "s"
+      ],
+      [
+        "u",
+        "al"
+      ],
+      [
+        "v",
+        "ed"
+      ],
+      [
+        "w",
+        "ind"
+      ],
+      [
+        "my",
+        "_dict"
+      ],
+      [
+        "20",
+        "20"
+      ],
+      [
+        "mon",
+        "g"
+      ],
+      [
+        "')",
+        "."
+      ],
+      [
+        "f",
+        "ul"
+      ],
+      [
+        "()",
+        "{"
+      ],
+      [
+        "count",
+        "s"
+      ],
+      [
+        "des",
+        "cript"
+      ],
+      [
+        "sp",
+        "an"
+      ],
+      [
+        "sm",
+        "all"
+      ],
+      [
+        "ifi",
+        "ed"
+      ],
+      [
+        "_",
+        "set"
+      ],
+      [
+        "e",
+        "p"
+      ],
+      [
+        "g",
+        "cd"
+      ],
+      [
+        "fun",
+        "c"
+      ],
+      [
+        "end",
+        "l"
+      ],
+      [
+        "::",
+        "-"
+      ],
+      [
+        "multip",
+        "lication"
+      ],
+      [
+        "bas",
+        "ic"
+      ],
+      [
+        "2",
+        "00"
+      ],
+      [
+        "data",
+        "frame"
+      ],
+      [
+        "pos",
+        "sible"
+      ],
+      [
+        "cor",
+        "respon"
+      ],
+      [
+        "[",
+        "::-"
+      ],
+      [
+        "st",
+        "reet"
+      ],
+      [
+        "on",
+        "g"
+      ],
+      [
+        "play",
+        "er"
+      ],
+      [
+        "exce",
+        "ption"
+      ],
+      [
+        "bal",
+        "ance"
+      ],
+      [
+        "_",
+        "value"
+      ],
+      [
+        "p",
+        "are"
+      ],
+      [
+        "to",
+        "m"
+      ],
+      [
+        "ce",
+        "ll"
+      ],
+      [
+        "ver",
+        "y"
+      ],
+      [
+        "ens",
+        "or"
+      ],
+      [
+        "recurs",
+        "ive"
+      ],
+      [
+        "-",
+        "="
+      ],
+      [
+        "as",
+        "ci"
+      ],
+      [
+        "with",
+        "in"
+      ],
+      [
+        "requi",
+        "red"
+      ],
+      [
+        "3",
+        "5"
+      ],
+      [
+        "_",
+        "of_"
+      ],
+      [
+        "ap",
+        "e"
+      ],
+      [
+        "last",
+        "_name"
+      ],
+      [
+        "jan",
+        "e"
+      ],
+      [
+        "asci",
+        "i"
+      ],
+      [
+        "i",
+        "ment"
+      ],
+      [
+        "z",
+        "y"
+      ],
+      [
+        "z",
+        "ip"
+      ],
+      [
+        "de",
+        "cl"
+      ],
+      [
+        "[]",
+        ","
+      ],
+      [
+        "op",
+        "en"
+      ],
+      [
+        "prime",
+        "s"
+      ],
+      [
+        "con",
+        "tact"
+      ],
+      [
+        "is_",
+        "prime"
+      ],
+      [
+        "45",
+        "6"
+      ],
+      [
+        "netw",
+        "ork"
+      ],
+      [
+        "#",
+        "!"
+      ],
+      [
+        "?",
+        ">"
+      ],
+      [
+        "ir",
+        "d"
+      ],
+      [
+        "ele",
+        "m"
+      ],
+      [
+        "prim",
+        "ary"
+      ],
+      [
+        "descript",
+        "ion"
+      ],
+      [
+        "correspon",
+        "ding"
+      ],
+      [
+        "b",
+        "order"
+      ],
+      [
+        "t",
+        "ch"
+      ],
+      [
+        "er",
+        "t"
+      ],
+      [
+        "place",
+        "hold"
+      ],
+      [
+        "3",
+        "4"
+      ],
+      [
+        "f",
+        "in"
+      ],
+      [
+        "i",
+        "ma"
+      ],
+      [
+        "as",
+        "ses"
+      ],
+      [
+        "so",
+        "me"
+      ],
+      [
+        "ac",
+        "cur"
+      ],
+      [
+        "\")",
+        "."
+      ],
+      [
+        "size",
+        "of"
+      ],
+      [
+        "pop",
+        "ulation"
+      ],
+      [
+        "x_",
+        "train"
+      ],
+      [
+        "clo",
+        "se"
+      ],
+      [
+        "#!",
+        "/"
+      ],
+      [
+        "f",
+        "ive"
+      ],
+      [
+        "lo",
+        "cal"
+      ],
+      [
+        "by",
+        "id"
+      ],
+      [
+        "rand",
+        "int"
+      ],
+      [
+        "fe",
+        "tch"
+      ],
+      [
+        "display",
+        "s"
+      ],
+      [
+        "iz",
+        "er"
+      ],
+      [
+        "exec",
+        "ut"
+      ],
+      [
+        "vers",
+        "ion"
+      ],
+      [
+        "flat",
+        "ten"
+      ],
+      [
+        "m",
+        "is"
+      ],
+      [
+        "use",
+        "s"
+      ],
+      [
+        "sent",
+        "iment"
+      ],
+      [
+        "calculate",
+        "_"
+      ],
+      [
+        "who",
+        "se"
+      ],
+      [
+        "dim",
+        "ension"
+      ],
+      [
+        "'",
+        "])"
+      ],
+      [
+        "<",
+        "-"
+      ],
+      [
+        "i",
+        "a"
+      ],
+      [
+        "n",
+        "th"
+      ],
+      [
+        "w",
+        "n"
+      ],
+      [
+        "ci",
+        "al"
+      ],
+      [
+        "comp",
+        "o"
+      ],
+      [
+        "provi",
+        "de"
+      ],
+      [
+        "mar",
+        "ks"
+      ],
+      [
+        "cs",
+        "v"
+      ],
+      [
+        "encry",
+        "pt"
+      ],
+      [
+        "placehold",
+        "er"
+      ],
+      [
+        ":",
+        "\","
+      ],
+      [
+        "c",
+        "enter"
+      ],
+      [
+        "pur",
+        "pose"
+      ],
+      [
+        "3",
+        "3"
+      ],
+      [
+        "i",
+        "ent"
+      ],
+      [
+        "st",
+        "and"
+      ],
+      [
+        "he",
+        "l"
+      ],
+      [
+        "cl",
+        "asses"
+      ],
+      [
+        "input",
+        "s"
+      ],
+      [
+        "conne",
+        "ction"
+      ],
+      [
+        "h",
+        "ex"
+      ],
+      [
+        "list",
+        "en"
+      ],
+      [
+        "end",
+        "s"
+      ],
+      [
+        "be",
+        "st"
+      ],
+      [
+        "add",
+        "_"
+      ],
+      [
+        "ho",
+        "st"
+      ],
+      [
+        "first",
+        "_name"
+      ],
+      [
+        "dep",
+        "th"
+      ],
+      [
+        "sk",
+        "learn"
+      ],
+      [
+        "nor",
+        "mal"
+      ],
+      [
+        "wind",
+        "ow"
+      ],
+      [
+        "pare",
+        "n"
+      ],
+      [
+        ":",
+        "]"
+      ],
+      [
+        "a",
+        "g"
+      ],
+      [
+        "r",
+        "ub"
+      ],
+      [
+        "con",
+        "cat"
+      ],
+      [
+        "pe",
+        "ar"
+      ],
+      [
+        "il",
+        "y"
+      ],
+      [
+        "rub",
+        "y"
+      ],
+      [
+        "(",
+        "{"
+      ],
+      [
+        "2",
+        "7"
+      ],
+      [
+        "x",
+        "y"
+      ],
+      [
+        "st",
+        "or"
+      ],
+      [
+        "it",
+        "ch"
+      ],
+      [
+        "co",
+        "ding"
+      ],
+      [
+        "def",
+        "in"
+      ],
+      [
+        "wh",
+        "ite"
+      ],
+      [
+        "current",
+        "_"
+      ],
+      [
+        "iz",
+        "ation"
+      ],
+      [
+        "\"",
+        "}"
+      ],
+      [
+        "n",
+        "on"
+      ],
+      [
+        "w",
+        "as"
+      ],
+      [
+        "input",
+        "_string"
+      ],
+      [
+        "[]",
+        ";"
+      ],
+      [
+        "contain",
+        "er"
+      ],
+      [
+        "quick",
+        "sort"
+      ],
+      [
+        "ri",
+        "es"
+      ],
+      [
+        "ev",
+        "ent"
+      ],
+      [
+        "fa",
+        "st"
+      ],
+      [
+        "accur",
+        "ac"
+      ],
+      [
+        "se",
+        "ction"
+      ],
+      [
+        "wor",
+        "k"
+      ],
+      [
+        "gen",
+        "er"
+      ],
+      [
+        "sw",
+        "itch"
+      ],
+      [
+        "squ",
+        "ares"
+      ],
+      [
+        ".",
+        "\")"
+      ],
+      [
+        "e",
+        "as"
+      ],
+      [
+        "la",
+        "zy"
+      ],
+      [
+        "spec",
+        "ified"
+      ],
+      [
+        "2",
+        "6"
+      ],
+      [
+        "b",
+        "er"
+      ],
+      [
+        "th",
+        "read"
+      ],
+      [
+        "model",
+        "s"
+      ],
+      [
+        "g",
+        "le"
+      ],
+      [
+        "t",
+        "ies"
+      ],
+      [
+        "an",
+        "tit"
+      ],
+      [
+        "ro",
+        "t"
+      ],
+      [
+        "qu",
+        "antit"
+      ],
+      [
+        "te",
+        "ch"
+      ],
+      [
+        "select",
+        "or"
+      ],
+      [
+        "proper",
+        "ties"
+      ],
+      [
+        "_",
+        "table"
+      ],
+      [
+        "e",
+        "very"
+      ],
+      [
+        "wr",
+        "it"
+      ],
+      [
+        "mo",
+        "ve"
+      ],
+      [
+        "fo",
+        "ur"
+      ],
+      [
+        "ac",
+        "c"
+      ],
+      [
+        "duplic",
+        "ate"
+      ],
+      [
+        ".",
+        "\"\"\""
+      ],
+      [
+        "f",
+        "ace"
+      ],
+      [
+        "m",
+        "i"
+      ],
+      [
+        "t",
+        "k"
+      ],
+      [
+        "en",
+        "code"
+      ],
+      [
+        "if",
+        "t"
+      ],
+      [
+        "find",
+        "s"
+      ],
+      [
+        "list_",
+        "of_"
+      ],
+      [
+        "cer",
+        "tain"
+      ],
+      [
+        "quantit",
+        "y"
+      ],
+      [
+        "element",
+        "byid"
+      ],
+      [
+        "table",
+        "_name"
+      ],
+      [
+        "get",
+        "elementbyid"
+      ],
+      [
+        "''",
+        "."
+      ],
+      [
+        "most",
+        "_"
+      ],
+      [
+        "dimension",
+        "al"
+      ],
+      [
+        "!",
+        "\");"
+      ],
+      [
+        "c",
+        "ket"
+      ],
+      [
+        "h",
+        "al"
+      ],
+      [
+        "ab",
+        "ility"
+      ],
+      [
+        "ac",
+        "count"
+      ],
+      [
+        "comput",
+        "er"
+      ],
+      [
+        "cour",
+        "se"
+      ],
+      [
+        "d",
+        "one"
+      ],
+      [
+        "o",
+        "k"
+      ],
+      [
+        "t",
+        "ensor"
+      ],
+      [
+        "do",
+        "wn"
+      ],
+      [
+        "jo",
+        "b"
+      ],
+      [
+        "start",
+        "ing"
+      ],
+      [
+        "_id",
+        "x"
+      ],
+      [
+        "sh",
+        "ape"
+      ],
+      [
+        "mid",
+        "d"
+      ],
+      [
+        "_",
+        "1"
+      ],
+      [
+        "g",
+        "reet"
+      ],
+      [
+        "p",
+        "un"
+      ],
+      [
+        "des",
+        "cending"
+      ],
+      [
+        "err",
+        "ors"
+      ],
+      [
+        "insert",
+        "ion"
+      ],
+      [
+        "sol",
+        "ve"
+      ],
+      [
+        "midd",
+        "le"
+      ],
+      [
+        "f",
+        "la"
+      ],
+      [
+        "t",
+        "ing"
+      ],
+      [
+        "cre",
+        "ating"
+      ],
+      [
+        "te",
+        "red"
+      ],
+      [
+        "gre",
+        "atest"
+      ],
+      [
+        "bo",
+        "b"
+      ],
+      [
+        "ho",
+        "ur"
+      ],
+      [
+        "sol",
+        "ution"
+      ],
+      [
+        "def",
+        "g"
+      ],
+      [
+        "age",
+        "s"
+      ],
+      [
+        "ren",
+        "der"
+      ],
+      [
+        "sq",
+        "r"
+      ],
+      [
+        "min",
+        "_idx"
+      ],
+      [
+        "fil",
+        "tered"
+      ],
+      [
+        "trans",
+        "form"
+      ],
+      [
+        "anim",
+        "al"
+      ],
+      [
+        "_",
+        "nums"
+      ],
+      [
+        "w",
+        "ise"
+      ],
+      [
+        "z",
+        "z"
+      ],
+      [
+        "pe",
+        "ct"
+      ],
+      [
+        "calcul",
+        "ator"
+      ],
+      [
+        "ang",
+        "o"
+      ],
+      [
+        "ple",
+        "ase"
+      ],
+      [
+        "!",
+        "\")"
+      ],
+      [
+        "3",
+        "6"
+      ],
+      [
+        "d",
+        "d"
+      ],
+      [
+        "set",
+        "s"
+      ],
+      [
+        "spe",
+        "cial"
+      ],
+      [
+        "match",
+        "es"
+      ],
+      [
+        "tok",
+        "en"
+      ],
+      [
+        "accurac",
+        "y"
+      ],
+      [
+        "fla",
+        "g"
+      ],
+      [
+        "bo",
+        "t"
+      ],
+      [
+        "ter",
+        "min"
+      ],
+      [
+        "type",
+        "s"
+      ],
+      [
+        "ser",
+        "vice"
+      ],
+      [
+        "test",
+        "_"
+      ],
+      [
+        "t",
+        "ask"
+      ],
+      [
+        "or",
+        "g"
+      ],
+      [
+        "bo",
+        "ld"
+      ],
+      [
+        "ho",
+        "me"
+      ],
+      [
+        "random",
+        "_"
+      ],
+      [
+        "ifi",
+        "er"
+      ],
+      [
+        "evalu",
+        "ate"
+      ],
+      [
+        ";",
+        "\">"
+      ],
+      [
+        "c",
+        "y"
+      ],
+      [
+        "e",
+        "st"
+      ],
+      [
+        "or",
+        "ient"
+      ],
+      [
+        "to",
+        "day"
+      ],
+      [
+        "li",
+        "sh"
+      ],
+      [
+        "mo",
+        "vie"
+      ],
+      [
+        "cont",
+        "in"
+      ],
+      [
+        "x_",
+        "test"
+      ],
+      [
+        "rel",
+        "u"
+      ],
+      [
+        "attribut",
+        "es"
+      ],
+      [
+        "a",
+        "ut"
+      ],
+      [
+        "p",
+        "ing"
+      ],
+      [
+        "ent",
+        "ial"
+      ],
+      [
+        "key",
+        "word"
+      ],
+      [
+        "ph",
+        "er"
+      ],
+      [
+        "scan",
+        "ner"
+      ],
+      [
+        "sqr",
+        "t"
+      ],
+      [
+        "orient",
+        "ed"
+      ],
+      [
+        "j",
+        "k"
+      ],
+      [
+        "m",
+        "il"
+      ],
+      [
+        "th",
+        "ird"
+      ],
+      [
+        "al",
+        "ign"
+      ],
+      [
+        "ur",
+        "ce"
+      ],
+      [
+        "ne",
+        "ural"
+      ],
+      [
+        "be",
+        "aut"
+      ],
+      [
+        "my",
+        "_"
+      ],
+      [
+        "lin",
+        "es"
+      ],
+      [
+        "web",
+        "page"
+      ],
+      [
+        "longest_",
+        "word"
+      ],
+      [
+        "anagram",
+        "s"
+      ],
+      [
+        "tup",
+        "le"
+      ],
+      [
+        "tensor",
+        "flow"
+      ],
+      [
+        "c",
+        "ent"
+      ],
+      [
+        "e",
+        "k"
+      ],
+      [
+        "al",
+        "ert"
+      ],
+      [
+        "if",
+        "ul"
+      ],
+      [
+        "sub",
+        "array"
+      ],
+      [
+        "algorithm",
+        "s"
+      ],
+      [
+        "red",
+        "uce"
+      ],
+      [
+        "err",
+        "y"
+      ],
+      [
+        "sup",
+        "er"
+      ],
+      [
+        "beaut",
+        "iful"
+      ],
+      [
+        "*",
+        "/"
+      ],
+      [
+        "7",
+        "0"
+      ],
+      [
+        "a",
+        "w"
+      ],
+      [
+        "m",
+        "m"
+      ],
+      [
+        "al",
+        "ice"
+      ],
+      [
+        "is",
+        "prime"
+      ],
+      [
+        "ch",
+        "ase"
+      ]
+    ]
+  }
+}
